@@ -2,15 +2,25 @@ name: Paper Digest
 
 on:
   schedule:
-    # 1st, 4th, 7th … 28th of each month. Cron has no "every 3 days", so the gap
-    # around month end varies by a day. Three slots per day (08:00, 14:00, 20:00
-    # UTC): if the LLMs are down at 08:00 the later slots retry; once a slot has
-    # published, the rest exit immediately.
-    - cron: "0 8,14,20 1,4,7,10,13,16,19,22,25,28 * *"
+    # Checks three times a day; main.py --auto decides whether an issue is due
+    # (every schedule.interval_days in config.yaml), so these runs double as
+    # retries and GitHub's late starts can't create extra issues.
+    # 13:17 / 19:17 / 01:17 UTC = 07:17 / 13:17 / 19:17 US Central (standard time).
+    - cron: "17 1,13,19 * * *"
   workflow_dispatch:   # manual "Run workflow" button in the Actions tab
+    inputs:
+      force:
+        description: "Publish now even if the last issue is less than 3 days old"
+        type: boolean
+        default: false
 
 permissions:
   contents: write      # lets the job commit docs/ (the web app) back to the repo
+
+# Never let two runs overlap (a late scheduled run + a manual one, say).
+concurrency:
+  group: paper-digest
+  cancel-in-progress: false
 
 jobs:
   digest:
@@ -37,12 +47,14 @@ jobs:
           EMAIL_FROM:       ${{ secrets.EMAIL_FROM }}
           EMAIL_TO:         ${{ secrets.EMAIL_TO }}
           SITE_URL: https://${{ github.repository_owner }}.github.io/${{ github.event.repository.name }}/
-        run: python main.py --from $(date -d '3 days ago' +%Y-%m-%d) --to $(date +%Y-%m-%d)
+        run: python main.py --auto ${{ inputs.force && '--force' || '' }}
 
       - name: Publish web app (commit docs/ → GitHub Pages)
         run: |
           git config user.name  "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           git add docs
-          git diff --cached --quiet || git commit -m "digest: $(date +%Y-%m-%d)"
+          git diff --cached --quiet && exit 0
+          git commit -m "digest: $(python -c 'import json; print(json.load(open("docs/papers.json"))[-1]["issue"])')"
+          git pull --rebase
           git push

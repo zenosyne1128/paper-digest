@@ -2,6 +2,14 @@
 
 selected_count: 5
 
+# Automatic publishing (GitHub Actions runs main.py --auto several times a day).
+# A new issue is published only once the last one is interval_days old, counted in
+# your own timezone, so issue dates match your calendar and never double up.
+schedule:
+  interval_days: 3
+  timezone: America/Chicago     # US Central Time
+  max_window_days: 7            # after missed days, fetch at most this far back
+
 date_range:
   days_back: 1
   # Optional explicit range if CLI dates are not provided:

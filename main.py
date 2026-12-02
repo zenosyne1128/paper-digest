@@ -4,9 +4,10 @@ import argparse
 import json
 import logging
 import os
-from datetime import date, timedelta
+from datetime import date, datetime, timedelta
 from pathlib import Path
 from typing import Callable
+from zoneinfo import ZoneInfo
 
 import yaml
 
@@ -36,7 +37,8 @@ def parse_args() -> argparse.Namespace:
     parser.add_argument("--dry-run", action="store_true", help="No LLM, no email: placeholder ranking, output to data/preview/.")
     parser.add_argument("--preview", action="store_true", help="Real LLM ranking, but no email; output to data/preview/.")
     parser.add_argument("--send-email", action="store_true", help="With --preview/--dry-run: also send the email, to test delivery.")
-    parser.add_argument("--force", action="store_true", help="Publish even if today's issue already exists.")
+    parser.add_argument("--auto", action="store_true", help="Scheduled mode: publish only when the last issue is interval_days old; dates come from the schedule config.")
+    parser.add_argument("--force", action="store_true", help="With --auto: publish now even if the interval hasn't passed.")
     parser.add_argument("--verbose", action="store_true", help="Print detailed fetch logs.")
     return parser.parse_args()
 
@@ -66,10 +68,37 @@ def load_keywords(config: dict, path: Path = Path("keywords.txt")) -> list[str]:
     return list(dict.fromkeys(line for line in lines if line and not line.startswith("#")))
 
 
+def local_today(config: dict) -> date:
+    """'Today' in your own timezone (schedule.timezone), not the server's UTC."""
+    tz = config.get("schedule", {}).get("timezone") or "UTC"
+    return datetime.now(ZoneInfo(tz)).date()
+
+
 def _parse_date(value: str) -> date:
     if value == "today":
         return date.today()
     return date.fromisoformat(value)
+
+
+def auto_date_range(config: dict, history: list[dict], force: bool) -> tuple[date, date, date] | None:
+    """Decide from the published history whether a new issue is due.
+
+    Returns (start, end, issue_date), or None when the last issue is too recent.
+    GitHub's scheduler may start runs hours late; because the decision depends only
+    on what has been published, a late or repeated run can never create an extra issue.
+    """
+    schedule = config.get("schedule", {})
+    interval = int(schedule.get("interval_days", 3))
+    max_window = int(schedule.get("max_window_days", 7))
+    today = local_today(config)
+    issues = sorted(item["issue"] for item in history if item.get("issue"))
+    last = date.fromisoformat(issues[-1]) if issues else None
+
+    if last and not force and (today - last).days < interval:
+        return None
+    # Cover everything since the last issue (catches up after failed days), capped.
+    start = max(last, today - timedelta(days=max_window)) if last else today - timedelta(days=interval)
+    return start, today, today
 
 
 def resolve_date_range(args: argparse.Namespace, config: dict) -> tuple[date, date, date]:
@@ -131,14 +160,18 @@ def main() -> None:
     config = load_config(Path(args.config))
     config["keywords"] = load_keywords(config)
     local_only = args.dry_run or args.preview
-    start_date, end_date, output_date = resolve_date_range(args, config)
-
-    # The workflow runs at several times on each digest day as a retry; once one
-    # of them has published, the later ones stop here.
-    if not local_only and not args.force:
-        if any(item.get("issue") == output_date.isoformat() for item in load_history(SITE_DIR)):
-            print(f"[skip] {output_date} 这一期已经发布，本次不再重复（需要时加 --force）。")
+    if args.auto and not local_only:
+        history = load_history(SITE_DIR)
+        resolved = auto_date_range(config, history, args.force)
+        if resolved is None:
+            last = max(item["issue"] for item in history if item.get("issue"))
+            interval = config.get("schedule", {}).get("interval_days", 3)
+            print(f"[skip] 上一期是 {last}，未满 {interval} 天，本次不发布。")
             return
+        start_date, end_date, output_date = resolved
+        print(f"[auto] 发布 {output_date} 这一期，抓取范围 {start_date} → {end_date}。")
+    else:
+        start_date, end_date, output_date = resolve_date_range(args, config)
 
     raw_papers = run_fetchers(config, start_date, end_date)
     deduped = deduplicate_papers(raw_papers)
