@@ -1757,5 +1757,138 @@
   "chinese_explanation": "该研究利用单细胞RNA测序（scRNA-seq）分析了糖尿病-结核病共病模型中肺部免疫细胞的异质性与信号通路改变（如IL-16、TNF和IFN-II响应异常）。虽然偏向应用型免疫学研究，但其单细胞细胞类型鉴定与差异表达分析流程可为单细胞转录组数据挖掘提供实际例证。",
   "key": "10.1101/2024.10.24.619799",
   "issue": "2026-12-02"
+ },
+ {
+  "title": "A nearly minimax optimal method for testing a large number of composite null hypotheses",
+  "authors": [
+   "Yaowu Liu",
+   "Xihong Lin"
+  ],
+  "source": "arXiv",
+  "date": "2026-12-03",
+  "link": "https://arxiv.org/abs/2612.05211v1",
+  "abstract": "Testing a large number of composite null hypotheses arises in many large-scale biomedical and genomic studies, including causal mediation, replication, and pleiotropy analyses. Traditional methods are often overly conservative, leading to substantial power loss. While recent approaches have improved performance, it remains challenging to simultaneously ensure type I error control, high power, and computational scalability. In this work, we propose an empirical Bayes method for large-scale composite null testing. A key component of our approach is a novel estimator of the type I error for the composite null hypothesis, for which we establish two minimax optimality properties. These properties provide theoretical support for type I error control and reduced conservativeness, thereby improving statistical power. We use the proposed type I error estimator to construct an estimator of the false discovery rate (FDR) for each fixed rejection region and prove that the resulting procedure asymptotically controls the FDR. We term our method the Minimax Optimal Test for Composite Nulls (MOTCON). The proposed method is also computationally efficient and scales readily to millions of hypotheses. We demonstrate the effectiveness and practical utility of the proposed method through extensive simulations and a multi-ancestry replication analysis.",
+  "doi": null,
+  "arxiv_id": "2612.05211",
+  "matched_keywords": [
+   "pleiotropy"
+  ],
+  "score": 9.5,
+  "score_reason": "Proposes MOTCON, an empirical Bayes method for large-scale composite null hypothesis testing with minimax theoretical guarantees, directly targeting pleiotropy and causal mediation analyses.",
+  "chinese_explanation": "该研究针对遗传学与因果推断中常见的多效性（pleiotropy）及因果中介分析难题，提出了具有极小化极大（minimax）最优性与 FDR 渐近控制能力的 MOTCON 方法。该方法解决了传统复合零假设检验过于保守、统计功效不足的问题，且可扩展至数百万级的假设检验。对于从事复杂多效性检验和基因组因果推断的研究者具有极高的理论与实用价值。",
+  "key": "2612.05211",
+  "issue": "2026-12-05"
+ },
+ {
+  "title": "Mapping whole-tissue spatial multi-omics at single-cell resolution with STEP",
+  "authors": [
+   "Zheqi Hu",
+   "Zirui Zhu",
+   "Linghan Cai",
+   "Yangen Zhan",
+   "Xiangming Yan",
+   "Zhikang Wang",
+   "Jingyun Chen",
+   "Bingqian Sun",
+   "Songhan Jiang",
+   "Sijing Du",
+   "Hongpeng Wang",
+   "Xiangtao Li",
+   "Fang Wang",
+   "Guohua Wang",
+   "Qi Zou",
+   "Yixuan Du",
+   "Zhiyuan Yuan",
+   "Yongbing Zhang"
+  ],
+  "source": "Nature Genetics",
+  "date": "2026-12-02",
+  "link": "https://www.nature.com/articles/s41588-026-02846-x",
+  "abstract": "<p>Nature Genetics, Published online: 02 December 2026; <a href=\"https://www.nature.com/articles/s41588-026-02846-x\">doi:10.1038/s41588-026-02846-x</a></p>This study introduces STEP, a computational framework that integrates probabilistic inference with deep learning for the integration of histology, spatially resolved transcriptomics, and single-cell and/or multi-omics data.",
+  "doi": "10.1038/s41588-026-02846-x",
+  "arxiv_id": null,
+  "matched_keywords": [
+   "single-cell"
+  ],
+  "score": 8.5,
+  "score_reason": "Introduces STEP, a probabilistic inference and deep learning computational framework for single-cell and spatial multi-omics integration.",
+  "chinese_explanation": "本文发表于 Nature Genetics，提出了结合概率推断与深度学习的计算框架 STEP，用于整合组织切片图像、空间转录组及单细胞多组学数据。该框架实现了单细胞分辨率下的空间组学图谱重建，为单细胞多组学数据的联合推断与计算建模提供了优秀的方法学借鉴。",
+  "key": "10.1038/s41588-026-02846-x",
+  "issue": "2026-12-05"
+ },
+ {
+  "title": "Phenotype risk scores (PheRS) for eating disorder aid in the identification of novel eating disorder associated genetic loci",
+  "authors": [
+   "Scalici, A.",
+   "Johnston, K.",
+   "Xu, J.",
+   "Miller-Fleming, T. W.",
+   "Baker, J. T.",
+   "Shuey, M. M.",
+   "Bulik, C.",
+   "Cox, N. J.",
+   "Huckins, L. M."
+  ],
+  "source": "medrxiv",
+  "date": "2026-12-02",
+  "link": "https://doi.org/10.64898/2026.11.30.26369334",
+  "abstract": "Background: Eating disorders (EDs) such as anorexia nervosa (AN), bulimia nervosa (BN), and binge-eating disorder (BED) are complex neuropsychiatric traits. Genome-wide association studies (GWAS) of EDs have characterized their shared genetic architecture with neuropsychiatric and metabolic traits. However, ED GWAS sample sizes remain small due to underdiagnosis or under-disclosure in clinical settings. One way to increase power of ED genetic analyses is by identifying likely ED cases in EHR-linked biobanks and by integrating ED-associated phenome in genetic analyses. Methods: We established phenome profiles for AN, BN, and BED in a large, deidentified electronic health record (EHR) system by phenome-wide association studies (PheWAS) of AN, BN, and BED. Using the effect estimates from each ED PheWAS, we constructed AN, BN, and BED phenotype risk scores (PheRS) in an BioVU and All of Us. We tested the predictive performance of each ED PheRS and conducted transcriptome-wide association studies (TWAS). Results: We found that AN, BN, and BED are associated with neuropsychiatric and metabolic phenotypes and explored shared and differential phenotypic patters across EDs. Each PheRS is highly predictive of ED case control status, and is specific to each ED. Using PheRS in genetic association analyses identifies biologically relevant novel ED genes. Conclusions: PheRS for EDs are an impactful tool to better phenotype EDs within EHRs to conduct better powered genomic analyses and promote novel gene discovery.",
+  "doi": "10.64898/2026.11.30.26369334",
+  "arxiv_id": null,
+  "matched_keywords": [
+   "GWAS",
+   "genome-wide association",
+   "TWAS"
+  ],
+  "score": 7.5,
+  "score_reason": "Combines Phenotype Risk Scores (PheRS) with biobank EHRs to enhance statistical power in GWAS and TWAS for novel locus discovery.",
+  "chinese_explanation": "该文章结合电子病历（EHR）系统的 PheWAS 提取表型风险评分（PheRS），并将其应用于 GWAS 与全转录组关联研究（TWAS）。研究表明该策略能显著弥补样本量不足的问题并提升基因位点发现的统计功效，为 TWAS 和 GWAS 在大型生物样本库中的挖掘提供了实用的分析策略。",
+  "key": "10.64898/2026.11.30.26369334",
+  "issue": "2026-12-05"
+ },
+ {
+  "title": "Multi-level Prediction and Landscape Characterization of Human γδ T Cells Across Single-Cell and Spatial Transcriptomic Atlases",
+  "authors": [
+   "Wen, K. N.",
+   "Huang, Y.",
+   "Park, S."
+  ],
+  "source": "biorxiv",
+  "date": "2026-12-02",
+  "link": "https://doi.org/10.64898/2026.11.24.769075",
+  "abstract": "Human{gamma}{delta} T cells contribute to tissue immunity and tumour responses, but their identification in single-cell transcriptomic data is limited by incomplete T-cell receptor (TCR) recovery and transcriptional overlap with {beta} T cells and NK cells. Here we present gdTProfiler, a transcriptome-based framework for{gamma}{delta} T-cell identification, V{delta}1/V{delta}2 subtype prediction and cell-state characterization. A joint classifier distinguished{gamma}{delta} T, {beta} T and NK cells with an average precision of 0.99 in donor-held-out and external datasets, and predicted V{delta}1/V{delta}2 subtype from non-TCR gene expression. In NK-annotated atlas populations, the model recovered all 25 cells with linked TRG/TRD sequences as{gamma}{delta} T cells, and these cells showed higher cytotoxic programme usage. Consensus non-negative matrix factorization identified eight transcriptional programmes that captured stimulus-associated variation and organized a cross-dataset atlas of 182,638{gamma}{delta} T-cell records. Applied to colorectal cancer spatial transcriptomics data, gdTProfiler identified candidate{gamma}{delta} T-cell-associated regions for follow-up. gdTProfiler provides an integrated framework and reusable reference for studying{gamma}{delta} T-cell identity and heterogeneity across single-cell and spatial datasets.",
+  "doi": "10.64898/2026.11.24.769075",
+  "arxiv_id": null,
+  "matched_keywords": [
+   "single-cell"
+  ],
+  "score": 7.2,
+  "score_reason": "Presents gdTProfiler, utilizing joint classification and non-negative matrix factorization (NMF) for single-cell cell-state and gene program characterization.",
+  "chinese_explanation": "该研究开发了单细胞转录组分析框架 gdTProfiler，利用联合分类器与共识非负矩阵分解（cNMF）提取表达程序，成功消除了非 TCR 基因表达对特定 T 细胞亚型鉴定的干扰。其非负矩阵分解与跨数据集细胞状态表征的方法学设计对单细胞 RNA-seq 分析及差异表达研究具有参考价值。",
+  "key": "10.64898/2026.11.24.769075",
+  "issue": "2026-12-05"
+ },
+ {
+  "title": "Robust Inference Under Generalized Linear Models with Missing Gaussian Mixture Covariates: Application to Logistic Regression",
+  "authors": [
+   "Mohamed Cherifi",
+   "Mohammed Nabil El Korso",
+   "Ammar Mesloub",
+   "Laurent Ferro-Famil"
+  ],
+  "source": "arXiv",
+  "date": "2026-12-03",
+  "link": "https://arxiv.org/abs/2612.05444v1",
+  "abstract": "This paper explores inference techniques within the framework of generalized linear models, where covariates are subject to missing data and outliers and are modeled as a Gaussian mixture. The study extends traditional methodologies for handling missing data by incorporating the structure of Gaussian mixture covariates. Specifically, we propose a robust stochastic Expectation-Maximization algorithm tailored for logistic regression (SEM-GMM), which enhances the model's resilience to both missing values and outliers. Through extensive simulations, we assess the performance of our approach in the logistic-regression setting across various missing data scenarios and model specifications. The derivations are presented for a generic canonical-link GLM, and the algorithm extends to other canonical links with a straightforward IRLS update of the regression coefficients. The results demonstrate the robustness and effectiveness of our approach in estimating model parameters and producing accurate statistical inferences. Throughout the paper, the missing-data mechanism is assumed ignorable, i.e., MCAR or MAR; the MNAR setting, which would require an explicit model of the missingness process, is left for future work.",
+  "doi": null,
+  "arxiv_id": "2612.05444",
+  "matched_keywords": [
+   "robust inference"
+  ],
+  "score": 6.8,
+  "score_reason": "Develops a robust stochastic EM algorithm (SEM-GMM) for logistic regression and canonical GLMs under missing Gaussian mixture covariates and outliers.",
+  "chinese_explanation": "本文研究了自变量包含高斯混合分布缺失值与异常值时广义线性模型（GLM）的稳健推断问题，设计了稳健随机 EM 算法（SEM-GMM）。论文给出了规范链接函数下的迭代更新公式，其应对离群点与缺失数据的统计推断思路对稳健基因组回归建模具有一定的方法学启发。",
+  "key": "2612.05444",
+  "issue": "2026-12-05"
  }
 ]
