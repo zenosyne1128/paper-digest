@@ -1890,5 +1890,162 @@
   "chinese_explanation": "本文研究了自变量包含高斯混合分布缺失值与异常值时广义线性模型（GLM）的稳健推断问题，设计了稳健随机 EM 算法（SEM-GMM）。论文给出了规范链接函数下的迭代更新公式，其应对离群点与缺失数据的统计推断思路对稳健基因组回归建模具有一定的方法学启发。",
   "key": "2612.05444",
   "issue": "2026-12-05"
+ },
+ {
+  "title": "Dissecting complex distributional genetic effects with the Genomic Method of Quantiles",
+  "authors": [
+   "Hamilton, F.",
+   "Butler-Laporte, G.",
+   "Hartwig, F. P.",
+   "Hemani, G.",
+   "Tilling, K.",
+   "Davey Smith, G.",
+   "Nivard, M. G."
+  ],
+  "source": "medrxiv",
+  "date": "2026-12-05",
+  "link": "https://doi.org/10.64898/2026.12.03.26369567",
+  "abstract": "Genome-wide association studies (GWAS) have mapped thousands of loci for human traits, yet almost all estimate only how each allele shifts a traits mean. That single average merges distinct biological processes, including unmeasured infection or disease, gene-environment and gene-sex interactions, drug treatment, and dominance, whose signatures lie across the phenotype distribution. Interpreting distributional effects has also been blocked by phenotype scale, because transformations change effects on the mean (shift) to effects on the variance (spread). Here we introduce the Genomic Method of Quantiles (G-MoQ), a fast quantile-GWAS framework that fits arbitrary mechanistic models from one scan and extracts principal components that are invariant to any strictly monotonic transformation. In UK Biobank, G-MoQ recovers sex-specific testosterone genetics blind to sex even under heavy overlap, and separates polyomavirus susceptibility (HLA) from antibody level (FUT2) without assay cutoffs. Across 21 trait analyses, five (including height and IGF-1) are effectively one-dimensional, 15 are irreducibly two-dimensional and one is three-dimensional, ruling out scale artefacts. Blind to modifiers, these second dimensions separate recorded liver disease and adiposity interaction in ALT (PNPLA3, TM6SF2), sex interaction in urate (SLC2A9), smoking-dependent lung function (CHRNA3/CHRNA5), cholesterol-lowering medication effects in LDL, and recessive UGT1A1 effects in bilirubin. In HbA1c, a third dimension reveals an unmeasured diabetes state (TCF7L2, HLA-DOB, CDKAL1) via a blind mixture model. G-MoQ provides a scale-free framework for dissecting complex genetic mechanisms and latent biological states directly from quantitative traits.",
+  "doi": "10.64898/2026.12.03.26369567",
+  "arxiv_id": null,
+  "matched_keywords": [
+   "GWAS",
+   "genome-wide association"
+  ],
+  "score": 9.5,
+  "score_reason": "Introduces G-MoQ, a scale-invariant quantile-GWAS framework developed by leading MR/GWAS quantitative geneticists to dissect complex distributional genetic effects, interactions (GxE, GxSex), and latent biological states beyond traditional mean-shift scans.",
+  "chinese_explanation": "该论文由G. Davey Smith和G. Hemani等著名MR/GWAS统计学家合作提出，开发了名为G-MoQ的快速分位数GWAS分析框架。该方法能从单次扫描中提取对严格单调变换不变的特征分量，打破了传统GWAS仅关注均值偏移（mean shift）的局限，成功分离了性状分布中的基因-环境交互作用、基因-性别交互作用及未测量的隐性疾病状态（如在UK Biobank中对ALT、尿酸、HbA1c等21种性状的应用）。对于从复杂遗传数据中挖掘潜在机制和非加性效应具有极高的统计学再利用价值。",
+  "key": "10.64898/2026.12.03.26369567",
+  "issue": "2026-12-08"
+ },
+ {
+  "title": "Dissecting the shared genetic architecture between autoimmune traits and neurodivergence",
+  "authors": [
+   "Kepinska, A. P.",
+   "Huckins, L. M."
+  ],
+  "source": "medrxiv",
+  "date": "2026-12-05",
+  "link": "https://doi.org/10.64898/2026.12.03.26369583",
+  "abstract": "Background: Immune-related conditions co-occur with attention-deficit/hyperactivity disorder (ADHD) and autism spectrum disorder (ASD), but whether they share genetic liability is unclear. A recent genomic structural equation modeling study found no shared neurodevelopmental and immune-mediated genetic signal, consistent with either no overlap or opposing genetic effects that cancel out. Methods: In 7,771 unrelated participants (52.8% male) of the Adolescent Brain Cognitive Development Study, from five ancestry groups, assessed annually from ages 9-10, we tested polygenic scores for 20 prespecified immune-related conditions against ADHD diagnosis and symptoms and two ASD measures. We followed associated pairs with conjunctional false discovery rate analysis, pathway-based polygenic scores, and pleiotropy-robust bidirectional two-sample Mendelian randomization. Results: Nine associations involving four conditions survived correction, all in European-ancestry participants. Polygenic liability to abdominal and pelvic pain was associated with ADHD (odds ratio [OR] 1.19-1.23) and ASD (OR 1.38-1.52) at four timepoints. Shared loci were extensive (3,657 variants with ADHD) but had discordant effect directions in all five pairs. Pathway scores restricted to shared loci yielded 61 associations, led by Notch signaling and neurodevelopmental gene sets; antigen processing and cross-presentation were the only set significant at two timepoints. Mendelian randomization supported effects of ADHD liability on abdominal and pelvic pain (OR 1.15, 95% CI 1.11-1.20) and other urinary system disorders (OR 1.11, 1.06-1.16), but no condition affected ADHD or ASD after correction. Conclusions: Immune-related conditions share localized, mixed-direction genetic architecture with ADHD and ASD that aggregate approaches may miss, with the strongest signal in symptom-defined rather than autoimmune diagnoses.",
+  "doi": "10.64898/2026.12.03.26369583",
+  "arxiv_id": null,
+  "matched_keywords": [
+   "Mendelian randomization",
+   "pleiotropy"
+  ],
+  "score": 9.0,
+  "score_reason": "Applies robust bidirectional two-sample Mendelian randomization and conjunctional FDR to dissect complex pleiotropic architectures and directional causal relationships between immune traits and neurodivergent outcomes (ADHD/ASD).",
+  "chinese_explanation": "该研究结合多组学分析与具水平多效性鲁棒性的双向两样本孟德尔随机化（MR）方法，深入解析免疫相关疾病与ADHD/自闭症（ASD）之间的共享遗传结构。研究表明两者在特定基因座（如Notch信号通路）上存在广泛但效应方向相反的局部重叠，并通过MR证实了ADHD遗传易感性对腹痛及尿路疾病的因果效应。该文在复杂性状间的多效性判定与双向因果推断方面提供了非常标准且具启发性的实证示范。",
+  "key": "10.64898/2026.12.03.26369583",
+  "issue": "2026-12-08"
+ },
+ {
+  "title": "Clonal embeddings allow exploratory analysis of lineage-resolved single-cell data",
+  "authors": [
+   "Isaev, S.",
+   "Erickson, A. G.",
+   "Adameyko, I.",
+   "Kharchenko, P. V."
+  ],
+  "source": "biorxiv",
+  "date": "2026-12-05",
+  "link": "https://doi.org/10.64898/2026.04.30.720820",
+  "abstract": "Assays coupling high-throughput lineage tracing with single-cell transcriptomics are transforming studies of development and disease biology, revealing not only major differentiation routes but also continuous fate biases and their putative regulators. Yet, analysis of such data presents challenges due to the sparse nature of clonal data and annotation dependencies. Towards that aim we developed a machine learning approach - clone2vec - which learns informative clone embeddings directly from the cellular expression manifold, bypassing discrete cell-type labels and remaining stable when clones are represented by few cells. This representation summarizes clonal variation as an interpretable geometry that supports exploration, identification of associated expression programs, and cross-dataset alignment. In prospective barcoding datasets spanning embryogenesis, tumorigenesis, and hematopoiesis, clone2vec recapitulates established clonal patterns and uncovers new axes of continuous variation in progenitor fate biases and differentiation status. In tumor microenvironments profiled with TCR sequencing, clone2vec recovers distinct Treg lineages as well as conserved CD8+ T cell sublineages across cancer types, including several bystander-like clonal subsets. Overall, clone2vec provides a robust solution for the exploratory analysis of lineage-coupled scRNA-seq data.",
+  "doi": "10.64898/2026.04.30.720820",
+  "arxiv_id": null,
+  "matched_keywords": [
+   "single-cell"
+  ],
+  "score": 9.0,
+  "score_reason": "Develops clone2vec, a machine learning method (from Peter V. Kharchenko's group) for representation learning and exploratory analysis of lineage-resolved single-cell transcriptomic data without relying on discrete cell-type labels.",
+  "chinese_explanation": "该研究由Peter V. Kharchenko团队开发了clone2vec算法，用于谱系追踪与单细胞转录组（scRNA-seq）结合数据的探索性分析。该方法直接在单细胞表达流形上学习表达克隆的向量嵌入，克服了传统克隆数据稀疏和依赖离散细胞类型标注的难题，可应用于胚胎发育、肿瘤微环境（TCR-seq）及造血系统的连续分化偏好挖掘。这为单细胞多模态与谱系数据分析提供了极具实用价值的新工具。",
+  "key": "10.64898/2026.04.30.720820",
+  "issue": "2026-12-08"
+ },
+ {
+  "title": "Proving Nonidentifiability in Causal Inference and Missing Data Problems by Extending Elementary Constructions",
+  "authors": [
+   "Juha Karvanen"
+  ],
+  "source": "arXiv",
+  "date": "2026-12-07",
+  "link": "https://arxiv.org/abs/2612.11242v1",
+  "abstract": "Identifiability is a key concept in causal inference and missing data problems. Proving the nonidentifiability of a causal or statistical quantity in a nonparametric setting can be a demanding task because, in the general case, the proof requires constructing two models that agree on everything observable but disagree on the quantity of interest. The constructions may also need to satisfy faithfulness and positivity requirements. We present tools for creating extended nonidentifiability constructions from existing ones both with and without the faithfulness requirement. We also show that requiring faithfulness for all variables other than the response indicators and proxy variables never makes a nonidentifiable quantity identifiable. To illustrate the proposed tools, we prove nonidentifiability in some data fusion problems and derive new sufficient graphical criteria for the nonidentifiability of the target law in missing data problems.",
+  "doi": null,
+  "arxiv_id": "2612.11242",
+  "matched_keywords": [
+   "causal inference"
+  ],
+  "score": 8.2,
+  "score_reason": "Develops theoretical constructions and graphical criteria for proving nonidentifiability in nonparametric causal inference and missing data settings.",
+  "chinese_explanation": "该论文系统性探讨了因果推断与缺失数据问题中的不可识别性（Nonidentifiability）证明，提出了在满足或不满足忠实性（faithfulness）及正定性条件下的推导工具与图标准（graphical criteria）。对于从事遗传因果推断和因果图模型理论研究的学者而言，文中提供的模型构造工具与不可识别性判定方法具有很强的理论借鉴意义。",
+  "key": "2612.11242",
+  "issue": "2026-12-08"
+ },
+ {
+  "title": "Exome sequencing directly implicates 82 genes in inflammatory bowel disease",
+  "authors": [
+   "Zhu, R.",
+   "Zhang, Q.",
+   "Yuan, K.",
+   "Zhang, R.",
+   "Turvey, A. K.",
+   "Stevens, C. R.",
+   "Fachal, L.",
+   "IIBDGC Sequencing Group,",
+   "Ahmad, T.",
+   "Bel Kok, K.",
+   "Bernstein, C. N.",
+   "Bokemeyer, B.",
+   "Brant, S. R.",
+   "Brooks, J.",
+   "Butterworth, J.",
+   "Cho, J. H.",
+   "Clark, K.",
+   "Cummings, F.",
+   "Duerr, R. H.",
+   "Ennis, S.",
+   "Farkkila, M.",
+   "Faubion, W. A.",
+   "Foley, S.",
+   "Franchimont, D.",
+   "Franke, A.",
+   "Hancock, L.",
+   "Hart, A.",
+   "Hooper, P.",
+   "Irving, P.",
+   "Jarvis, M.",
+   "Johnston, E.",
+   "Karlson, E. W.",
+   "Kemp, C.",
+   "Kennedy, N.",
+   "Kupcinskas, J.",
+   "Lamb, C.",
+   "Lees, C.",
+   "Lewis, J.",
+   "Li, A.",
+   "Limdi, J.",
+   "Loescher, B.-S.",
+   "Louis, E.",
+   "McCauley, J. L.",
+   "McGovern, D.",
+   "McLaughlin, J.",
+   "Moa"
+  ],
+  "source": "medrxiv",
+  "date": "2026-12-05",
+  "link": "https://doi.org/10.64898/2026.05.08.26352648",
+  "abstract": "Inflammatory bowel disease (IBD) is a chronic immune-mediated disorder of the gastrointestinal tract. Most associated genetic variants lie in non-coding regions, making it difficult to identify causal genes and decipher disease mechanisms1,2. Here we analysed low frequency coding variants detected in whole-exome and whole-genome sequencing data from 86,213 IBD cases and 478,363 controls of European genetic ancestries, using single-variant association analyses and rare-variant burden tests. Integrating with common coding variants (minor allele frequency > 0.1) from GWAS fine-mapping, we implicated 82 genes in IBD susceptibility across the allele frequency spectrum. Many newly implicated IBD genes are supported by orthogonal genomic or pleiotropic evidence, pointing to disease-related pathways and nominating targets with therapeutic relevance. We further identified allelic series and non-additive effects at key loci such as NOD2 and TYK2. These results show that large-scale sequencing can resolve disease genes and pathways that remain ambiguous from non-coding association alone, providing a more direct route from human genetics to biological insight and therapeutic hypotheses, and motivating comparable sequencing efforts in non-European populations, in which distinct sets of low frequency and rare variants will be found.",
+  "doi": "10.64898/2026.05.08.26352648",
+  "arxiv_id": null,
+  "matched_keywords": [
+   "GWAS"
+  ],
+  "score": 8.0,
+  "score_reason": "Integrates large-scale sequencing rare-variant burden tests with GWAS fine-mapping across allele frequencies to directly identify 82 causal IBD genes and uncover non-additive effects.",
+  "chinese_explanation": "本文联合86,213例IBD患者与超47万对照的全外显子/全基因组测序数据，整合罕见变异累积检验（burden test）与GWAS精细定位（fine-mapping），直接在全等位基因频率谱上锁定了82个IBD致病基因。研究揭示了NOD2和TYK2等关键基因座的等位基因系列（allelic series）与非加性效应，展示了从非编码区GWAS信号跨越到测序级别编码区致病基因定位的完整流程，对遗传因果推断与靶点发现有直接参考价值。",
+  "key": "10.64898/2026.05.08.26352648",
+  "issue": "2026-12-08"
  }
 ]
