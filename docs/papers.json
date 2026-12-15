@@ -2228,5 +2228,137 @@
   "chinese_explanation": "该论文利用All of Us生物样本库中超7万名多族裔人群的数据，系统分析了51个神经发育拷贝数变异（CNV）位点对62种电子病历表型的多效性（pleiotropy）影响。研究采用了组合置换检验、对照匹配及敏感性分析，对于研究多表型/多响应遗传关联与基因多效性具有实证参考意义。",
   "key": "10.64898/2026.09.13.26362959",
   "issue": "2026-12-11"
+ },
+ {
+  "title": "Flow-based Nonparametric Instrumental Variables Regression: Estimation, Inference, and Structural Gradient Recovery",
+  "authors": [
+   "Lican Kang",
+   "Junwei Liu",
+   "Junjie Shi"
+  ],
+  "source": "arXiv",
+  "date": "2026-12-14",
+  "link": "https://arxiv.org/abs/2612.22091v1",
+  "abstract": "Nonparametric instrumental variables regression seeks a structural function $f_0$ satisfying $\\mathbb{E}[f_0(\\mathbf{x})\\mid\\mathbf{z}]=\\mathbb{E}[y\\mid\\mathbf{z}]$. The left side involves an unknown conditional expectation operator that must be evaluated as the candidate function changes. Conditional flow matching learns the law of the endogenous covariates $\\mathbf{x}$ given the instruments $\\mathbf{z}$, so a single batch of draws at each $\\mathbf{z}$ serves to integrate every candidate. A second flow targets the conditional outcome law. Its Wasserstein error controls the error in the mean on the right. Both flows are trained by least squares and sampled by finite Euler schemes. We estimate the target $f_0$ by minimizing a Sobolev-regularized conditional-moment criterion over rectified power unit networks and obtain its gradient by differentiating the fitted network. Under the smoothness, approximation and link conditions, the squared $L^2$ risks for the function and gradient have orders $n^{-2β/(2β+2a+d)}$ and $n^{-2(β-1)/(2β+2a+d)}$ up to logarithmic factors, where $β>1$ is structural smoothness, $a$ measures ill-posedness and $d$ is the covariate dimension. Matching lower bounds on a fixed model class establish minimax optimality in the outcome sample size $n$ with the specified auxiliary samples and simulation budgets. We also obtain a minimax rate for the conditional outcome law in Wasserstein distance up to logarithmic factors. Furthermore, for pointwise inference on $f_0$, we average subsample refits of both flows and the structural network. Under additional variance, ensemble size and bias conditions, a corrected three-sample infinitesimal jackknife yields asymptotically valid confidence intervals.",
+  "doi": null,
+  "arxiv_id": "2612.22091",
+  "matched_keywords": [
+   "instrumental variables",
+   "instrumental variable"
+  ],
+  "score": 9.0,
+  "score_reason": "Proposes a flow-based nonparametric instrumental variable (NPIV) regression approach using conditional flow matching, Sobolev regularization, and infinitesimal jackknife inference.",
+  "chinese_explanation": "论文针对非参数工具变量（NPIV）回归难题，提出了基于条件流匹配（conditional flow matching）与Sobolev正则化的结构函数估计与推断方法。该方法利用流模型学习内生变量在工具变量条件下的分布，并结合Jackknife重抽样给出了渐近有效的点推断置信区间，为非线性工具变量因果推断提供了理论完备的方法学参考。",
+  "key": "2612.22091",
+  "issue": "2026-12-15"
+ },
+ {
+  "title": "Invariant Distributional Prediction: A Generative Approach under Exogenous Shifts",
+  "authors": [
+   "Anastasiia Holovchak",
+   "Sorawit Saengkyongam",
+   "Nicolai Meinshausen",
+   "Xinwei Shen",
+   "Nicola Gnecco"
+  ],
+  "source": "arXiv",
+  "date": "2026-12-14",
+  "link": "https://arxiv.org/abs/2612.22164v1",
+  "abstract": "We study prediction under distribution shifts induced by an exogenous variable, which is observed during training time but unavailable at test time. Under hidden confounding, such shifts change both the marginal distribution of the covariates and the conditional distribution of the target given the covariates, causing predictors optimized for the training distribution to generalize poorly. In this setting, our aim is to learn a stable predictor even when the structural outcome function is not identifiable. We propose InvDIV, an invariant extension of the distributional instrumental variable (DIV) method. InvDIV is a generative algorithm that learns a predictive distribution of the target that is stable across admissible shifts. We further introduce a regularisation procedure that, under suitable conditions, selects the most predictive model among population-optimal solutions. This distributional perspective allows us to compute different predictive targets, such as means and quantiles, as functionals of a single fitted model. Under specific assumptions on the data-generating process and the model class, we show that the induced mean and quantile predictors have invariant residual distributions across admissible shifts. We study the performance of InvDIV in simulations, apply it to a biosignal data set, and provide an implementation in R.",
+  "doi": null,
+  "arxiv_id": "2612.22164",
+  "matched_keywords": [
+   "instrumental variable"
+  ],
+  "score": 8.5,
+  "score_reason": "Introduces InvDIV, an invariant extension of distributional instrumental variable methods designed for robust causal prediction under hidden confounding and exogenous shifts.",
+  "chinese_explanation": "该研究提出了分布工具变量（DIV）的不变性扩展框架（InvDIV），旨在利用外生工具变量解决存在未观测混杂及分布偏移时的稳定预测问题。论文将均值与分位数预测统一为生成模型的泛函，并保证残差分布在跨环境分布偏移下的不变性，对基于工具变量的稳健因果推断具有很强的借鉴意义。",
+  "key": "2612.22164",
+  "issue": "2026-12-15"
+ },
+ {
+  "title": "Characterizing the genetics of complex chronic pain profiles: dimension-reduction genome wide association in the UK Biobank Experience of Pain questionnaire",
+  "authors": [
+   "Johnston, K. J. A.",
+   "Staples-Ager, J.",
+   "Retallick-Townsley, K.",
+   "Gelernter, J.",
+   "Brennand, K.",
+   "Huckins, L. M."
+  ],
+  "source": "medrxiv",
+  "date": "2026-12-11",
+  "link": "https://doi.org/10.64898/2026.12.09.26370056",
+  "abstract": "BackgroundChronic pain is a common, often debilitating experience, with a significant heritable component. Previous genetic studies have examined chronic pain as a symptom or vital sign, as well as diagnoses where chronic pain is a main symptom. We used the UK Biobank 2019 Experience of Pain questionnaire to examine chronic pain, as both a collection of individual complex traits, and as an underlying concept that could be examined through dimension-reduction of the entire questionnaire.\n\nMethodsWe performed genome wide association studies of 58 EOP items that met phenotype quality control criteria in 168078-173927 UKB participants with REGENIE. We then performed phenotypic imputation followed by Factor Analysis of Mixed Data (FAMD) to reduce the EOP questionnaire in dimension. We then performed GWAS on the Dimensions with eigenvalue > 1 (first 14 dimensions). We examined heritability and genetic correlations amongst individual-question traits, amongst dimensions, and dimension 1-5 vs other chronic pain traits. We partitioned heritability using stratified-LDSC. We then used S-PrediXcan to investigate genetically regulated gene expression (GREX) associated with Dimension 1 and performed tissue and gene-pathway enrichment tests to find tissues and gene sets enriched for Dimension 1 genes.\n\nResultsDimension 1 explained almost 20% variance across the Experience of Pain. The first 5 Dimensions can be loosely described (based on loadings) as  little energy over past two weeks,  hopelessness over the last two weeks,  mobility problems today,  recurring headaches and  fatigue or exhaustion.\n\nWe found that PC-GWAS applied to EOP was a valid and powerful way to find trait-associated variants. Dimension 1 was significantly heritable. More than 400 significant gene-tissue associations were found, and Dimension 1 heritability was overrepresented in functionally and evolutionarily relevant regions undergoing negative selection.",
+  "doi": "10.64898/2026.12.09.26370056",
+  "arxiv_id": null,
+  "matched_keywords": [
+   "GWAS"
+  ],
+  "score": 8.5,
+  "score_reason": "Combines dimension reduction (FAMD/PC-GWAS) on high-dimensional multi-item data with TWAS (S-PrediXcan) to map genetically regulated gene expression.",
+  "chinese_explanation": "该论文采用混合数据因子分析（FAMD）对多项复杂问卷表型进行维度压缩，并结合主成分GWAS与S-PrediXcan（TWAS）分析框架，识别与降维表型显著相关的遗传调控基因表达（GREX）及富集组织。这种多响应/多表型降维与转录组关联分析结合的策略非常符合多性状遗传因果推断的研究需求。",
+  "key": "10.64898/2026.12.09.26370056",
+  "issue": "2026-12-15"
+ },
+ {
+  "title": "Mapping brain mitochondrial DNA ageing",
+  "authors": [
+   "Green, A. P.",
+   "Insalata, F.",
+   "Fertan, E.",
+   "Golder, Z.",
+   "Nie, Y.",
+   "Spillantini, M. G.",
+   "Chinnery, P. F.",
+   "Jones, N. S."
+  ],
+  "source": "biorxiv",
+  "date": "2026-12-11",
+  "link": "https://doi.org/10.64898/2026.12.09.772263",
+  "abstract": "We provide the first large-scale single-cell mapping of the accumulation of mitochondrial DNA mutations in ageing brains. Combining 28,522 newly generated single-cell transcriptomes from 7 mice and 4 naked mole rats with publicly available datasets, we use a total of more than 7.1 million cells from 343 animals across three sequencing modalities, including new Oxford Nanopore Technology data. We find that over 95% of mtDNA mutations are found in less than 1% of cells (low-prevalence), making them invisible to bulk sequencing. These mutations accumulate in a co-ordinated manner across cell-types and by 24 months, a macroscopic fraction of mouse brain cells carry a low-prevalence homoplasmic mutation. In age-matched animals, naked mole-rat microglia showed markedly lower levels of heteroplasmic mutations than mouse microglia, suggesting that mutation accumulation proceeds at a slower pace in a longer-lived organism. Calibrating based on levels of mtDNA mutations near homoplasmy we predict a naked mole-rat lifespan of 33 years, a figure compatible with recent experiments. Despite widespread accumulation of low-prevalence mutations, we find little evidence of selection against them, in contrast to those mutations shared across larger numbers of cells, which show clear signatures of purifying selection. We further find that low-prevalence mutations co-occurred in the same mitochondrial gene in a cell 60% more often than expected by chance, with co-occurring mutations having similar heteroplasmy; the two effects were more pronounced for transversion mutations compared to transitions. Linking mtDNA mutations to gene expression revealed titration-like burden-dependent transcriptional alterations: higher heteroplasmy and multiple mutations were associated with more pronounced transcriptional shifts, characterised by downregulation of metabolic, lysosomal and endocytic pathways.",
+  "doi": "10.64898/2026.12.09.772263",
+  "arxiv_id": null,
+  "matched_keywords": [
+   "single-cell"
+  ],
+  "score": 8.5,
+  "score_reason": "Integrates large-scale single-cell RNA-seq transcriptomics with single-cell genetic variant analysis to quantify heteroplasmy burden and cell-type-specific differential expression shifts.",
+  "chinese_explanation": "该研究利用超过700万个单细胞转录组（scRNA-seq）与纳米孔测序数据，首次在大规模单细胞水平上映射了线粒体DNA突变累积与异质性。论文将单细胞突变荷载与单细胞基因表达变化紧密关联，揭示了突变剂量依赖性的差异表达与通路改变，为单细胞基因组学与单细胞转录组分析提供了出色的应用范例。",
+  "key": "10.64898/2026.12.09.772263",
+  "issue": "2026-12-15"
+ },
+ {
+  "title": "Leisure-time physical activity, blood pressure trajectories, and hypertension risk across adulthood: observational and Mendelian randomization analyses in the CORDELIA-Catalunya Study",
+  "authors": [
+   "Hernando-Redondo, J.",
+   "Polo-Alonso, S.",
+   "Camps-Vilaro, A.",
+   "Elosua, R.",
+   "Bermudez-Lopez, M.",
+   "Toran-Monserrat, P.",
+   "Fornara, E.",
+   "Valdivielso, J. M.",
+   "Lopez-Infante, V. M.",
+   "Jimenez-Navarro, A.",
+   "Castro-Boque, E.",
+   "Cruz, R.",
+   "Marrugat, J.",
+   "Hernaez, A."
+  ],
+  "source": "medrxiv",
+  "date": "2026-12-11",
+  "link": "https://doi.org/10.64898/2026.12.10.26370113",
+  "abstract": "Background: Although leisure-time physical activity (LTPA) is associated with lower blood pressure (BP), its relationship with age-related lifelong systolic and diastolic BP (SBP, DBP) trajectories and the causal nature of these associations remain uncertain. Methods: We pooled 15,504 adults (52% women; cohorts: REGICOR-ACRISC, ILERVAS, ARTPER) with baseline LTPA assessments, genotype data, and repeated BP measurements from electronic health records (1990-2024). LTPA was categorized above or below cohort-specific medians, and moderate-to-vigorous LTPA (MVLTPA) as <100 or [&ge;]100 METs-min/day. Mendelian randomization analyses compared participants above and below the median of a cardiorespiratory fitness polygenic risk score. BP trajectories were modeled using spline mixed-effects models. First occurrence of SBP [&ge;]140 mmHg or DBP [&ge;]90 mmHg was assessed using inverse probability-weighted Kaplan-Meier curves and Cox models. Results: Higher LTPA was associated with slower SBP increases between ages 30-60 (+0.288 vs. +0.347 mmHg/year) and lower risk of reaching SBP [&ge;]140 mmHg (HR 0.93, 95% CI 0.88-0.98). Adequate MVLTPA was also associated with lower risk (HR 0.90, 95% CI 0.83-0.96). Associations were stronger in women, while DBP findings were less consistent. Mendelian randomization analyses showed no consistent associations with lower BP increases or either BP threshold. Conclusions: Higher LTPA was associated with modestly favorable lifelong SBP trajectories and lower risk of elevated BP across adulthood, particularly among women. However, genetic findings did not provide convergent evidence supporting a causal protective effect.",
+  "doi": "10.64898/2026.12.10.26370113",
+  "arxiv_id": null,
+  "matched_keywords": [
+   "Mendelian randomization"
+  ],
+  "score": 8.0,
+  "score_reason": "Combines longitudinal spline mixed-effects models of blood pressure trajectories with Mendelian randomization based on a cardiorespiratory fitness polygenic risk score.",
+  "chinese_explanation": "该论文结合了30余年的纵向血压轨迹建模（样条混合效应模型）与基于心肺适能多基因风险评分（PRS）的孟德尔随机化（MR）分析，对比观察性关联与遗传因果效应的异同。该研究将纵向连续表型与MR设计相结合，对复杂纵向表型的遗传因果推断具有实际借鉴价值。",
+  "key": "10.64898/2026.12.10.26370113",
+  "issue": "2026-12-15"
  }
 ]
