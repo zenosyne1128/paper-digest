@@ -2548,5 +2548,133 @@
   "chinese_explanation": "该论文对22q11.2微缺失综合征患者及对照的胎脑皮质进行了高分辨率单细胞RNA测序（scRNA-seq），深入开展了细胞类型特异性差异表达分析（differential expression）、拟时间序与RNA速度计算，并揭示了差异基因在精神分裂症等GWAS风险基因上的显著收敛。该研究为单细胞转录组差异分析及遗传风险基因在特定细胞类型的验证提供了典型样例。",
   "key": "10.64898/2026.12.11.772975",
   "issue": "2026-12-18"
+ },
+ {
+  "title": "Genetically-proxied lower PAR1 and renal phenotypes: a drug-target Mendelian Randomization study",
+  "authors": [
+   "Tang, H.",
+   "Gaunt, T. R.",
+   "Walker, V. M."
+  ],
+  "source": "medrxiv",
+  "date": "2026-12-18",
+  "link": "https://doi.org/10.1101/2024.08.08.24311690",
+  "abstract": "Background: Experimental studies have identified protease-activated receptor-1 (PAR1) as a potential therapeutic target for nephrotic syndrome (NS). We investigated the causal effects of PAR1 (encoded by F2R) on renal phenotypes using drug-target Mendelian randomization (MR). Methods: We performed colocalization analyses between plasma PAR1 protein levels or blood F2R expression (UKB-PPP, eQTLGen, and GTEx) and kidney F2R expression (NephQTL2). Drug-target MR was conducted using thrombotic diseases as positive controls from FinnGen, including venous thromboembolism (VTE), deep venous thrombosis, and arterial embolism and thrombosis. Renal outcomes included chronic kidney disease (CKD), microalbuminuria, estimated glomerular filtration rate (eGFR), and urinary albumin-to-creatinine ratio (uACR) from CKDGen, and NS from a meta-analysis of FinnGen and a novel UK Biobank GWAS. Serum albumin from UK Biobank was included in sensitivity analyses. Results: Colocalization supported shared genetic signals between blood and tubulointerstitial F2R expression (posterior probabilities: 89.1% for eQTLGen and 95.4% for GTEx), but not between plasma PAR1 and tubulointerstitial F2R expression. MR estimates were expressed per standard deviation decrease in plasma PAR1 levels or F2R expression. Genetically proxied lower PAR1 levels and F2R expression were associated with directionally lower VTE risk (OR [95% CI]: UKB-PPP, 0.84 [0.71 - 1.00]; eQTLGen, 0.94 [0.88 - 1.01]; GTEx, 0.89 [0.75 - 1.06]). Corresponding estimates indicated higher CKD risk (UKB-PPP, 1.17 [0.99 - 1.38]; eQTLGen, 1.12 [1.02 - 1.23]; GTEx, 1.24 [1.05 - 1.46]) and directionally lower eGFR ({beta} ; [95% CI]: UKB-PPP,-0.01 [-0.05 - 0.04]; eQTLGen,-0.02 [-0.06 - 0.01]; GTEx,-0.04 [-0.08 - 0.01]). Findings for NS were inconclusive, with wide confidence intervals. Conclusions: Genetically proxied lower PAR1 levels and F2R expression may reduce VTE risk but increase CKD risk, with weaker evidence for lower eGFR and inconclusive evidence for effects on uACR. These findings warrant caution when considering anti-PAR1 therapy for NS, given the potential adverse renal implications and inconclusive evidence regarding NS.",
+  "doi": "10.1101/2024.08.08.24311690",
+  "arxiv_id": null,
+  "matched_keywords": [
+   "Mendelian randomization",
+   "GWAS",
+   "eQTL"
+  ],
+  "score": 8.8,
+  "score_reason": "Applies drug-target Mendelian randomization and multi-tissue eQTL colocalization (eQTLGen, GTEx, NephQTL2) with GWAS data to infer causal effects of target gene expression on disease phenotypes.",
+  "chinese_explanation": "该研究结合多组织eQTL数据（eQTLGen、GTEx和NephQTL2）与GWAS摘要数据，采用药物靶向孟德尔随机化（MR）和遗传共定位方法评估了F2R/PAR1基因表达对肾脏表型的因果效应。论文利用血栓形成相关疾病作为正对照验证工具变量，分析了PAR1表达下调与慢性肾脏病（CKD）风险的因果关系。这为基于eQTL与MR方法的药物靶点因果推断及安全评估提供了典型的应用示例。",
+  "key": "10.1101/2024.08.08.24311690",
+  "issue": "2026-12-21"
+ },
+ {
+  "title": "iPFN: Prior-Fitted Networks for Individualized and Average Causal Effect Estimation under Network Interference",
+  "authors": [
+   "Chengdong Xu",
+   "Zhiyi Huang",
+   "Suo Li",
+   "Jiayi Xiang",
+   "Fang Kong",
+   "Yiyan Huang",
+   "Chengchun Shi",
+   "Zhiheng Zhang",
+   "Ting Li"
+  ],
+  "source": "arXiv",
+  "date": "2026-12-18",
+  "link": "https://arxiv.org/abs/2612.30997v1",
+  "abstract": "Accurate estimates of individual treatment effects help decision makers identify who benefits from an intervention and allocate limited resources. Under network interference, however, an individual's outcome can depend on treatments assigned to others. Modeling these dependencies and individual responses often requires substantial domain knowledge and statistical expertise. We introduce iPFN, a prior-fitted network for estimating individual and average causal effects under network interference. Combining Bayesian causal inference with pretraining on simulated network experiments, iPFN learns to map experimental data directly to causal effects. A single posterior update estimates direct, spillover and total effects for every individual and their corresponding population averages, without retraining or tuning on the target network. We analyze prediction risk and characterize when individual predictions improve on a common estimate. Extensive experiments show that iPFN accurately estimates individual causal effects across diverse network structures and interference mechanisms, demonstrating the ability of prior-fitted networks to generalize across complex network experiments.",
+  "doi": null,
+  "arxiv_id": "2612.30997",
+  "matched_keywords": [
+   "causal inference"
+  ],
+  "score": 7.8,
+  "score_reason": "Proposes iPFN, a statistical machine learning method combining Bayesian causal inference with prior-fitted networks to estimate individual and average causal effects under network interference without retraining.",
+  "chinese_explanation": "本文提出了iPFN方法，将贝叶斯因果推断与模拟实验预训练相结合，用于在网络干扰（Network Interference）环境下估计个体与总体的因果效应。该方法通过单次后验更新即可直接给出直接效应与溢出效应，且无需在目标网络上重新微调。这为复杂依赖结构下的因果推断与统计估计提供了有价值的方法论思路。",
+  "key": "2612.30997",
+  "issue": "2026-12-21"
+ },
+ {
+  "title": "Modeling Unseen Data with Structural Curvature Decomposition Generates Accurate Predictions of Gene Expression in Diverse Contexts",
+  "authors": [
+   "Jason Z. Kim",
+   "Nicolas Perrin-Gilbert",
+   "Erkan Narmanli",
+   "Alexandre Lanau",
+   "Philippe Martin",
+   "Christopher R. Myers",
+   "Itai Cohen",
+   "Joshua J. Waterfall",
+   "James P. Sethna"
+  ],
+  "source": "arXiv",
+  "date": "2026-12-18",
+  "link": "https://arxiv.org/abs/2612.31348v1",
+  "abstract": "Natural systems with emergent behaviors often organize along low-dimensional and nonlinear manifolds of high-dimensional spaces. For example, despite the tens of thousands of genes in the human genome, the principled study of genomics is fruitful because cells rely on coordinated gene programs that result in lower dimensional phenotypes. To uncover this organization from data, many nonlinear dimensionality reduction techniques construct models by preserving structure in the measured high-dimensional data along low-dimensional spaces. However, the nonlinearities can produce excess distortions that lead to model parameters that are difficult to interpret, and to inaccurate predictions for new out-of-distribution (OOD) data from previously unseen conditions. We address these limitations through a process we term Structural Curvature Decomposition (SCD). SCD produces a mathematically complete decomposition of all distortions in dimensionality reduction, and selectively regularizes them to model and extrapolate the structure of not only the data, but also of the underlying physical processes that generate the data for accurate OOD prediction. To demonstrate its utility, we apply SCD on single-cell RNA sequencing (scRNA-seq) and bulk RNA-seq datasets for development, cell differentiation, and cancer gene expression, and find that SCD outperforms other methods in predicting gene expression profiles in unseen conditions and time points, and more importantly it provides consistent latent embeddings that preserving both local and global structure, and recovers known single-gene and gene program drivers. Broadly, we anticipate that applying SCD to data-driven models will enable more robust, predictive, and generalizable models in any high-dimensional system with emergent low-dimensional behavior.",
+  "doi": null,
+  "arxiv_id": "2612.31348",
+  "matched_keywords": [
+   "single-cell"
+  ],
+  "score": 7.5,
+  "score_reason": "Develops Structural Curvature Decomposition (SCD) for scRNA-seq data to perform regularized nonlinear dimensionality reduction and accurately predict gene expression under unseen out-of-distribution conditions.",
+  "chinese_explanation": "论文提出了结构曲率分解（SCD）降维框架，旨在解决高维单细胞转录组（scRNA-seq）降维过程中的非线性扭曲问题。该方法通过选择性正则化扭曲成分，保留基因表达流形的局部与全局结构，从而实现对未观测条件（OOD）及时间点基因表达的高精度外推预测。这对于单细胞干预效应模拟和低维细胞表型表征建模具有启发意义。",
+  "key": "2612.31348",
+  "issue": "2026-12-21"
+ },
+ {
+  "title": "CCIDeconv: Hierarchical model for deconvolution of subcellular cell-cell interactions in single-cell data",
+  "authors": [
+   "Jayakumar, R.",
+   "Panwar, P.",
+   "Yang, J. Y. H.",
+   "Ghazanfar, S."
+  ],
+  "source": "biorxiv",
+  "date": "2026-12-18",
+  "link": "https://doi.org/10.64898/2026.03.26.714643",
+  "abstract": "Cell-cell interaction (CCI) underlies several fundamental biological processes, including development, homeostasis and disease progression. Subcellular spatial transcriptomics (sST) provides an opportunity to examine whether CCI-associated signals show compartment-specific patterns within cells. Assessing CCI at subcellular level can help us gain insights into the distinct pathway activation and signalling patterns. We developed a novel approach that deconvolutes CCI into subcellular CCI (sCCI) information from non-spatial single-cell transcriptomics (scRNA- seq) based CCI using a modified CellChat-derived communication score. By estimating communication scores separately for cytoplasmic and nuclear compartments, we identified compartment-associated sCCI. We then deconvolved whole-cell communication scores into subcellular compartments using a hierarchical classification and regression framework, which we call CCIDeconv. To ensure biological fidelity, we integrated protein localization data from the Human Protein Atlas in our deconvolution model. Across nine publicly available human sST datasets, leave-one- dataset-out validation achieved a median composite score of 0.75, with mean R2 values of 0.87 and 0.80 for cytoplasmic- and nuclear-associated scores, respectively. Performance without spatial features approached that of spatial models as the number of training datasets increased, supporting application to non-spatial scRNA-seq data. This highlighted the potential for prediction of sCCI from scRNA-seq, given a sufficiently large number of training datasets. Overall, our method can attribute whole-cell CCI to its subcellular compartments, allowing researchers to dissect sCCI patterns and gain insights into the underlying biology of healthy and disease tissues. Keywords Cell-Cell Communication, Single Cell RNA-seq, Predictive Modeling, Bioinformatics, Transcriptomics, Machine Learning",
+  "doi": "10.64898/2026.03.26.714643",
+  "arxiv_id": null,
+  "matched_keywords": [
+   "single cell RNA-seq",
+   "single-cell"
+  ],
+  "score": 7.3,
+  "score_reason": "Presents CCIDeconv, a hierarchical regression framework to deconvolute whole-cell cell-cell interaction scores into subcellular (cytoplasmic/nuclear) components using scRNA-seq data and spatial priors.",
+  "chinese_explanation": "研究开发了CCIDeconv分层回归模型，用于将非空间单细胞转录组（scRNA-seq）推断的细胞间通讯（CCI）信号反卷积拆解到细胞质与细胞核等亚细胞结构中。方法整合了Human Protein Atlas蛋白定位数据作为先验，并在多个亚细胞空间转录组数据集上验证了预测精度。这为单细胞数据的细胞通讯建模和统计反卷积算法研发提供了新视点。",
+  "key": "10.64898/2026.03.26.714643",
+  "issue": "2026-12-21"
+ },
+ {
+  "title": "Assessing Predictive Reliability and Biological Consistency of Gene Imputation Methods in Spatial Transcriptomics",
+  "authors": [
+   "Amit Kumar",
+   "Maninder Kaur",
+   "Sudeepta Mishra",
+   "Raghvendra Mall",
+   "Sukrit Gupta"
+  ],
+  "source": "arXiv",
+  "date": "2026-12-18",
+  "link": "https://arxiv.org/abs/2612.30660v1",
+  "abstract": "Spatial transcriptomics (ST) maintains tissue architecture while also allowing spatially resolved gene expression profiling. Although sequencing-based ST platforms like Visium allow transcriptome-wide profiling, targeted imaging-based platforms, for example Xenium, usually measure a predefined panel consisting of a few hundred to a few thousand genes. Numerous computational methods have been proposed to predict unmeasured genes using single-cell RNA sequencing (scRNA-seq) reference data. However, their ability to recover biologically meaningful expression remains insufficiently characterized. We benchmark eight methods (gimVI, SpaGE, Tangram, stDiff, SpaIM, SpaGene, VISTA, and CASPER) on five paired ST-scRNA-seq datasets spanning mouse brain, human lung, colitis, and breast cancer, using five-fold gene-wise cross-validation. In addition to Pearson correlation coefficient (PCC), Spearman rank correlation coefficient (SRCC), and Mean Absolute Percentage Error (MAPE), we evaluate cell clustering, highly variable gene recovery, and pathway-level gene-wise SRCC.   No single method performs best across all datasets or evaluation metrics. SpaGE, Tangram, SpaIM and CASPER achieve the highest correlations, although absolute accuracy is modest, with the best PCC ranging from 0.173 (STARmap, Tangram) to 0.403 (breast cancer, SpaGE). SpaIM and CASPER achieve the highest PCC on seqFISH and UC1_NI, respectively. VISTA best preserves cellular organization on the colitis (UC1_NI) and breast cancer datasets (Adjusted Rand Index 0.703 and 0.672, respectively), yet its pathway-level SRCC on STARmap remains below 0.09, whereas Tangram achieves 0.156-0.195. Our findings indicate that strong aggregate reconstruction does not ensure preservation of cellular structure or pathway-level signal. Therefore, method selection should be guided by the downstream biological question.",
+  "doi": null,
+  "arxiv_id": "2612.30660",
+  "matched_keywords": [
+   "single-cell"
+  ],
+  "score": 7.0,
+  "score_reason": "Rigorously benchmarks 8 spatial transcriptomics gene imputation algorithms using scRNA-seq references, dissecting performance across pathways, clustering, and cell-type resolution.",
+  "chinese_explanation": "该论文对8种借助单细胞RNA测序（scRNA-seq）参考集进行空间转录组基因补全（Gene Imputation）的方法进行了全面基准评估。研究不仅评价了常规的全局相关系数，还深入剖析了细胞聚类能力、高变基因恢复率以及通路层面的表达相关性。结果表明全局恢复高并不等同于细胞结构与通路信号的真实保留，为单细胞与空间转录组整合分析的方法选择提供了详尽的数据支持。",
+  "key": "2612.30660",
+  "issue": "2026-12-21"
  }
 ]
