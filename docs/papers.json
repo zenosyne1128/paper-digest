@@ -2676,5 +2676,147 @@
   "chinese_explanation": "该论文对8种借助单细胞RNA测序（scRNA-seq）参考集进行空间转录组基因补全（Gene Imputation）的方法进行了全面基准评估。研究不仅评价了常规的全局相关系数，还深入剖析了细胞聚类能力、高变基因恢复率以及通路层面的表达相关性。结果表明全局恢复高并不等同于细胞结构与通路信号的真实保留，为单细胞与空间转录组整合分析的方法选择提供了详尽的数据支持。",
   "key": "2612.30660",
   "issue": "2026-12-21"
+ },
+ {
+  "title": "Accounting for nuisance parameter uncertainty in two-stage, doubly robust, and double machine learning estimation",
+  "authors": [
+   "Minxuan Wu",
+   "Caleb H. Miles",
+   "Joseph Antonelli"
+  ],
+  "source": "arXiv",
+  "date": "2026-12-23",
+  "link": "https://arxiv.org/abs/2612.39181v1",
+  "abstract": "Inference for two-stage estimators in causal inference often relies on asymptotic approximations that treat nuisance parameter uncertainty as negligible under sufficiently fast nuisance convergence rates. In modern settings where nuisance estimators converge slowly or exhibit substantial finite-sample variability, uncertainty quantification can be unreliable and anticonservative. We study variance estimation and inference for a broad class of smooth semiparametric functionals with estimated nuisance parameters. We first propose a variance estimator and inferential strategy that explicitly accounts for nuisance parameter uncertainty through an estimated sampling distribution of the parameters of the nuisance functions, and show that it is conservative in finite samples and consistent asymptotically. For settings in which the sampling distribution of nuisance estimators is unknown but cross-fitting is employed, we provide novel theoretical results showing that cross-fitting can partially, but not fully, account for nuisance-induced variability and may lead to either over- or under-estimation of uncertainty. We characterize the behavior of standard variance estimators in important special cases, including double machine learning estimators for the average treatment effect. Through theoretical analysis and simulations, our results demonstrate that nuisance parameter uncertainty can substantially affect inference, and that the proposed approaches can address this issue.",
+  "doi": null,
+  "arxiv_id": "2612.39181",
+  "matched_keywords": [
+   "causal inference"
+  ],
+  "score": 8.8,
+  "score_reason": "Provides a theoretical framework for accounting for nuisance parameter uncertainty in two-stage, doubly robust, and double machine learning estimators, directly relevant to instrumental variable and causal inference methodology.",
+  "chinese_explanation": "本文针对因果推断中的两阶段估计（two-stage estimation）和双重机器学习（DML），探讨了当讨厌参数收敛较慢或有限样本变异较大时标准方差估计不可靠的问题。作者提出了能显式纳入讨厌参数不确定性的方差估计与推断策略，并揭示了交叉验证（cross-fitting）在方差估计中的局限性，对工具变量及两阶段因果推断的方法学研究具有重要的参考价值。",
+  "key": "2612.39181",
+  "issue": "2026-12-24"
+ },
+ {
+  "title": "When Should Gene Semantics Correct Graph-Based Perturbation Predictions?",
+  "authors": [
+   "Binrui Zhang",
+   "Chunchen Wang",
+   "Li Sun",
+   "Guangyu Wang",
+   "Philip S. Yu",
+   "Chuan Shi"
+  ],
+  "source": "arXiv",
+  "date": "2026-12-23",
+  "link": "https://arxiv.org/abs/2612.38866v1",
+  "abstract": "Single-cell perturbation assays measure gene-expression responses to genetic interventions, but their condition space precludes exhaustive measurement. Prediction can therefore prioritize unmeasured conditions. Gene dependencies are naturally represented as graphs: coexpression and functional relations let graph models transfer observed effects, yet sparse training or graph support weakens extrapolation. Pretrained representations provide complementary knowledge, but may perturb reliable graph responses in the current context. Thus, for each unmeasured condition, the model must decide whether semantic information should correct the graph prediction and by how much without observing its response. We propose Graph-grounded Semantic Routing (GSR), a framework for single-cell perturbation prediction. GSR builds a topology-aware graph response, maps frozen text-derived semantics through a zero-initialized translator to a candidate perturbation-track residual, and uses a label-free Evidence Gate for bounded condition-wise admission. To our knowledge, GSR is the first perturbation-prediction framework to make graph-semantic reliability explicit, label-free, and auditable at the condition level. Across six benchmark datasets evaluated with Systema, GSR has the highest three-seed mean 20-DE correlation, with relative gains of up to 67.5% over the strongest non-GSR baseline. Analyses show that reliability varies by condition and that unconditional semantic admission can degrade prediction.",
+  "doi": null,
+  "arxiv_id": "2612.38866",
+  "matched_keywords": [
+   "single-cell"
+  ],
+  "score": 8.5,
+  "score_reason": "Introduces Graph-grounded Semantic Routing (GSR), a novel framework for single-cell genetic perturbation prediction (Perturb-seq setting) that dynamic routing semantic corrections for graph predictions.",
+  "chinese_explanation": "针对单细胞基因扰动实验（perturbation assays）中未测量条件难以全面覆盖的问题，本文提出了Graph-grounded Semantic Routing (GSR) 预测框架。该方法结合图模型与预训练文本语义，利用无标签的Evidence Gate动态决定是否使用语义信息矫正图预测，在多个基准数据集上显著提升了微分表达（DE）相关性的预测效果。",
+  "key": "2612.38866",
+  "issue": "2026-12-24"
+ },
+ {
+  "title": "Single-cell genetics identifies cell-type-specific effector genes across complex traits and diseases",
+  "authors": [
+   "Albert Henry",
+   "Anne Senabouth",
+   "Rika Tyebally",
+   "Blake Bowen",
+   "Peter C. Allen",
+   "Eleanor Spenceley",
+   "Eszter Sagi-Zsigmond",
+   "Rachael A. McCloy",
+   "Anna S. E. Cuomo",
+   "Jianan Fan",
+   "Hao Lawrence Huang",
+   "Hope A. Tanudisastro",
+   "Angli Xue",
+   "Oscar Dong",
+   "Bradley T. Harris",
+   "Tobi Alegbe",
+   "Tim Raine",
+   "Carl A. Anderson",
+   "Gibran Hemani",
+   "Katrina M. de Lange",
+   "Gemma A. Figtree",
+   "Alex W. Hewitt",
+   "Daniel G. MacArthur",
+   "Joseph E. Powell"
+  ],
+  "source": "Nature Genetics",
+  "date": "2026-12-23",
+  "link": "https://www.nature.com/articles/s41588-026-02876-5",
+  "abstract": "<p>Nature Genetics, Published online: 23 December 2026; <a href=\"https://www.nature.com/articles/s41588-026-02876-5\">doi:10.1038/s41588-026-02876-5</a></p>Using immune single-cell regulatory genetics, this study identifies specific cell types and genes that influence disease risk, providing insights into disease biology and potential therapeutic targets.",
+  "doi": "10.1038/s41588-026-02876-5",
+  "arxiv_id": null,
+  "matched_keywords": [
+   "single-cell"
+  ],
+  "score": 8.7,
+  "score_reason": "Leverages immune single-cell regulatory genetics (sc-eQTLs) to identify cell-type-specific effector genes and mechanisms for complex diseases.",
+  "chinese_explanation": "该研究发表于《Nature Genetics》，利用免疫细胞单细胞调控遗传学（single-cell regulatory genetics）数据，定位了影响复杂性状与疾病风险的细胞类型特异性效应基因（effector genes）。研究展现了如何利用单细胞分辨率的遗传调控信息推动GWAS位点向功能基因与因果机制的转化。",
+  "key": "10.1038/s41588-026-02876-5",
+  "issue": "2026-12-24"
+ },
+ {
+  "title": "Optimal Categorical Instrumental Variables*",
+  "authors": [
+   "Thomas Wiemann"
+  ],
+  "source": "Journal of Business &amp; Economic Statistics",
+  "date": "2026-12-23",
+  "link": "https://doi.org/10.1080/07350015.2026.2782832",
+  "abstract": "",
+  "doi": "10.1080/07350015.2026.2782832",
+  "arxiv_id": null,
+  "matched_keywords": [
+   "instrumental variables",
+   "instrumental variable"
+  ],
+  "score": 8.2,
+  "score_reason": "Develops statistical methodology for constructing optimal instrumental variables in the presence of categorical instruments.",
+  "chinese_explanation": "本文发表于计量经济学顶级期刊《Journal of Business & Economic Statistics》，研究分类工具变量（categorical instrumental variables）设定下的最优工具变量构造与估计问题。该理论方法对于处理离散/分类工具变量以及提高工具变量推断的统计效率具有直接的应用价值。",
+  "key": "10.1080/07350015.2026.2782832",
+  "issue": "2026-12-24"
+ },
+ {
+  "title": "A transcriptome-wide association study across multiple tissues identified candidate susceptibility genes for IgA nephropathy",
+  "authors": [
+   "Tong Xie",
+   "Xiaoxia Liu",
+   "Yu He",
+   "Mengting Fang",
+   "Haotian Tang",
+   "Yuemiao Zhang",
+   "Hong Zhang"
+  ],
+  "source": "Frontiers in Genetics",
+  "date": "2026-12-22",
+  "link": "https://doi.org/10.3389/fgene.2026.2003583",
+  "abstract": "<jats:sec>\n                    <jats:title>Background</jats:title>\n                    IgA nephropathy is the most common primary glomerulonephritis worldwide and the leading cause of kidney failure in young people. The aim of this study was to prioritize candidate susceptibility genes of IgA nephropathy through transcriptome-wide association studies (TWAS) and provide new clues for the early diagnosis and treatment of the disease.\n                  </jats:sec>\n                  <jats:sec>\n                    <jats:title>Methods</jats:title>\n                    We integrated IgA nephropathy genome-wide association studies (GWAS) summary statistics with Genotype-Tissue Expression (GTEx) v8 expression quantitative trait locus data and performed multi-tissue TWAS using MetaXcan across disease-relevant tissues. Candidate genes were further assessed using FUSION; colocalization analysis (COLOC) and fine-mapping were applied to prioritize putative causal genes and variants; pathway enrichment and protein–protein interaction (PPI) analyses were used to characterize their biological functions and interaction networks; and summary data-based Mendelian randomization (SMR) was used to evaluate associations between genetically predicted gene expression and IgA nephropathy risk. Independent whole blood and intestinal biopsy transcriptomes, including bulk and single-cell RNA-seq (scRNA-seq) data, were subsequently used for validation.\n                  </jats:sec>\n                  <jats:sec>\n                    <jats:title>Results</jats:title>\n                    \n                      We identified 58 candidate susceptibility genes for IgA nephropathy, of which 15 were prioritized as core targets based on convergent genetic evidence. Enrichment analyses highlighted complement-related functions, particularly complement and coagulation cascades in intestinal tissues, whereas T-cell proliferation and differentiation findings were exploratory. Peripheral blood validation showed nominally significant upregulation of CARD9, HVCN1, and OPRD1 in IgA nephropathy patients, accompanied by higher estimated relative proportions of monocytes and CD4\n                      <jats:sup>+</jats:sup>\n                      naive T cells. Several core targets, including HVCN1, TNFRSF4, FAM216A, and LNPEP, showed cell-type-specific dysregulation, and TNFSF4 expression was associated with active pathological lesions. Intestinal transcriptomic analyses showed nominal expression differences involving OPRD1 and complement factor H-related genes. ScRNA-seq further revealed preferential CFH expression in intestinal fibroblasts, suggesting a potential involvement of these cells in the intestinal microenvironment of IgA nephropathy. However, neither CFH expression nor the proportion of CFH-positive fibroblasts differed significantly between groups.\n                    \n                  </jats:sec>\n                  <jats:sec>\n                    <jats:title>Conclusion</jats:title>\n                    This study systematically identified and prioritized IgA nephropathy candidate susceptibility genes through integrated TWAS and multi-omic analyses. The results highlight intestinal complement regulation and mucosal immune dysregulation as potential contributors to IgA nephropathy pathogenesis. These findings provide insights and suggest potential therapeutic targets.\n                  </jats:sec>",
+  "doi": "10.3389/fgene.2026.2003583",
+  "arxiv_id": null,
+  "matched_keywords": [
+   "Mendelian randomization",
+   "GWAS",
+   "genome-wide association",
+   "single-cell RNA-seq",
+   "single-cell",
+   "TWAS"
+  ],
+  "score": 8.6,
+  "score_reason": "Demonstrates an integrative genetic causal inference pipeline combining multi-tissue TWAS, COLOC, summary data-based Mendelian randomization (SMR), eQTLs, and single-cell RNA-seq validation.",
+  "chinese_explanation": "该研究系统整合了多组织TWAS（MetaXcan、FUSION）、统计共定位（COLOC）以及基于汇总数据的孟德尔随机化（SMR），利用GTEx eQTL数据挖掘IgA肾病的易感基因，并结合单细胞转录组（scRNA-seq）数据在特定细胞类型中进行了验证，呈现了从GWAS/eQTL到TWAS和SMR的完整因果推断分析范式。",
+  "key": "10.3389/fgene.2026.2003583",
+  "issue": "2026-12-24"
  }
 ]
