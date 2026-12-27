@@ -2818,5 +2818,131 @@
   "chinese_explanation": "该研究系统整合了多组织TWAS（MetaXcan、FUSION）、统计共定位（COLOC）以及基于汇总数据的孟德尔随机化（SMR），利用GTEx eQTL数据挖掘IgA肾病的易感基因，并结合单细胞转录组（scRNA-seq）数据在特定细胞类型中进行了验证，呈现了从GWAS/eQTL到TWAS和SMR的完整因果推断分析范式。",
   "key": "10.3389/fgene.2026.2003583",
   "issue": "2026-12-24"
+ },
+ {
+  "title": "Endogenous negative controls resolve missing-control bias in human atlases",
+  "authors": [
+   "Kai Guo"
+  ],
+  "source": "arXiv",
+  "date": "2026-12-24",
+  "link": "https://arxiv.org/abs/2612.40173v1",
+  "abstract": "Translating human single-cell atlases into clinical medicine faces a pervasive paradox: most patient biopsies lack matched local healthy controls. Ethical barriers to biopsy, post-mortem biobank divergence and field cancerization in tumour-adjacent normal tissue force reliance on external atlases or foundation models that confound disease biology with cohort and processing shifts. Across six organs (>2,000 donors), external referencing produces up to 64.6% biological-null false discoveries, reverses up to 39.1% of microglial disease directions across reference swaps and leaves 100-million-cell foundation models 1.92-2.46-fold more sensitive to cohort shifts than to Alzheimer's biology. Here we introduce Evidence-Constrained Neural Reference Learning (ENRL), using co-sampled non-target cell types per biopsy as internal negative controls to remove cohort shifts under four operating rules with calibrated 95% confidence bounds. Across five organs, ENRL cuts null false positives 3.8-4.4-fold and narrows confidence bounds 43.7%, reduces spurious cross-disorder convergence across 1,228 brain donors with proteomic confirmation (odds ratio 3.01), flags cross-organ single-cell versus single-nucleus capture artefacts without retraining (11.4-fold enrichment) and exposes macrophage-enriched immune-checkpoint inversion in lung cancer. By recasting co-sampled bystander cell types as endogenous negative controls, this work shifts reference-based genomics from heuristic batch correction to principled inference.",
+  "doi": null,
+  "arxiv_id": "2612.40173",
+  "matched_keywords": [
+   "single-cell"
+  ],
+  "score": 9.0,
+  "score_reason": "Proposes Evidence-Constrained Neural Reference Learning (ENRL) using co-sampled bystander cells as endogenous negative controls to eliminate missing-control cohort shifts and false discoveries in single-cell atlases.",
+  "chinese_explanation": "该研究针对单细胞图谱缺乏匹配健康对照导致的批次效应与伪阳性发现问题，提出了基于证据约束神经网络参考学习（ENRL）的方法。该方法巧妙地将同一活检组织中共采样的非目标细胞类型作为内源性负对照（endogenous negative controls），建立了带有95%置信界限的统计推断框架。实验表明该方法能将假阳性率降低3.8-4.4倍，为单细胞基因组学中的偏差校正与稳健推断提供了严谨的方法论参考。",
+  "key": "2612.40173",
+  "issue": "2026-12-27"
+ },
+ {
+  "title": "Text-assisted conformal causal inference for randomized trials with missing outcomes",
+  "authors": [
+   "Liangbo Lyu",
+   "Tom Hongyi Liu",
+   "Fan Li",
+   "Bingkai Wang"
+  ],
+  "source": "arXiv",
+  "date": "2026-12-24",
+  "link": "https://arxiv.org/abs/2612.41200v1",
+  "abstract": "Unstructured text is increasingly available in randomized trials but is rarely used in standard analyses, largely because it cannot be directly incorporated into conventional regression models. Motivated by the Brighten Study, which collected baseline text on study motivations, we develop a conformal causal inference framework that leverages text covariates to construct prediction intervals for individual treatment effects in randomized trials with missing outcomes. Text information is incorporated through embeddings or large-language-model-based predictions and is used to improve outcome and outcome missingness modeling. We propose two algorithms: one for individuals with observed treatment and outcome information, and one for individuals with baseline covariates only. Under missingness at random, we derive finite-sample marginal coverage bounds that account for estimation of inverse probability weights and, for the second algorithm, calibration using pseudo-outcomes. In addition, we extend our algorithms and their bounds to nonignorable missingness under conditional location shifts between observed and unobserved outcomes. Simulation studies demonstrate that incorporating text can improve coverage when it helps predict outcome missingness and shorten prediction sets when it provides additional prognostic information, particularly in larger trials. Applications to three randomized trials further illustrate our methods and the distinct roles of outcome and missingness prediction.",
+  "doi": null,
+  "arxiv_id": "2612.41200",
+  "matched_keywords": [
+   "causal inference"
+  ],
+  "score": 8.5,
+  "score_reason": "Develops a text-assisted conformal causal inference framework that incorporates unstructured baseline text embeddings to construct finite-sample valid prediction intervals for individual treatment effects under missing outcomes.",
+  "chinese_explanation": "该论文针对含有缺失结局的随机对照试验，提出了结合文本协变量与大语言模型嵌入的适形因果推断（conformal causal inference）框架。方法在随机缺失以及非可忽略缺失假设下推导了有限样本边际覆盖界限，并设计了基于伪结局校准的推断算法。该框架展示了如何将非结构化文本数据融入因果效应预测区间构造中，为复杂协变量下的因果推断提供了严谨的统计理论支持。",
+  "key": "2612.41200",
+  "issue": "2026-12-27"
+ },
+ {
+  "title": "Beyond overall similarity: Element-wise local transfer learning for high-dimensional Gaussian graphical models",
+  "authors": [
+   "Liyang Yang",
+   "Guojun Zhu",
+   "Mingyang Ren"
+  ],
+  "source": "arXiv",
+  "date": "2026-12-24",
+  "link": "https://arxiv.org/abs/2612.40557v1",
+  "abstract": "High-dimensional Gaussian graphical models provide a powerful framework for uncovering conditional dependence structures in complex biological systems, but their estimation can be unstable when data in a target domain are limited. Related datasets offer valuable auxiliary information, yet cross-domain similarity is rarely uniform across an entire network. Existing transfer learning methods primarily characterize relatedness at the overall level and may therefore overlook informative structures that vary from edge to edge. We introduce the concept of element-wise local similarity, under which each target edge may be associated with a different set of informative auxiliary domains, and develop a corresponding transfer learning framework for high-dimensional Gaussian graphical models. It enables selective borrowing without prespecifying informative auxiliary domains while allowing the transfer penalty to become locally inactive when auxiliary information is incompatible. Under suitable regularity conditions, we establish the existence of a strict local minimizer whose element-wise error adapts to the more favorable of the local-transfer rate and the target-domain benchmark, thereby providing an explicit safeguard against negative transfer. An application to single-cell subgroups from the same disease identifies biologically interpretable differences in target-network connectivity relative to estimation based on target data alone.",
+  "doi": null,
+  "arxiv_id": "2612.40557",
+  "matched_keywords": [
+   "single-cell"
+  ],
+  "score": 8.2,
+  "score_reason": "Introduces element-wise local transfer learning for high-dimensional Gaussian graphical models to infer network conditional dependence structures from single-cell transcriptomics data while theoretical safeguards prevent negative transfer.",
+  "chinese_explanation": "本文提出了面向高维高斯图模型的元素级局部迁移学习框架，旨在解决目标域单细胞数据样本量有限时的条件独立网络估计难题。该方法允许网络中的不同边独立选择有益的辅助域进行局部信息共享，同时给出了防止负迁移的理论收敛速率保证。在单细胞亚群数据集上的应用验证了其相比传统单域估计在揭示基因调控网络差异方面的优势。",
+  "key": "2612.40557",
+  "issue": "2026-12-27"
+ },
+ {
+  "title": "BEYOND CYP2C19: A MULTI-OMICS MACHINE LEARNING MODEL FOR CLOPIDOGREL RESPONSE IN AFRICAN AMERICANS",
+  "authors": [
+   "Singh, A.",
+   "Yang, G.",
+   "Alarcon, C.",
+   "Yanek, L.",
+   "Becker, L.",
+   "Faraday, N.",
+   "Nutescu, E.",
+   "OBrien, T.",
+   "Tuck, M.",
+   "Gong, L.",
+   "Klein, T.",
+   "Meltzer, D.",
+   "Johnson, J.",
+   "Malave, J.",
+   "Cavallari, L. H.",
+   "Barbour, A.",
+   "Perera, M."
+  ],
+  "source": "medrxiv",
+  "date": "2026-12-25",
+  "link": "https://doi.org/10.64898/2026.12.23.26371360",
+  "abstract": "Background: Clopidogrel non-response disproportionately affects African Americans (AAs) and contributes to adverse cardiovascular outcomes, with existing predictors explaining limited response variability in this population. Polygenic risk scores (PRSs) lack diverse representation and other molecular datatypes. Methods: We evaluated whether integrating genomic, platelet transcriptomic, and demographic data using machine learning could improve prediction of platelet reactivity units (PRU) in AAs. PRSs for ADP-induced platelet aggregation were constructed using PRS-CS and the summary statistics from an AA genome-wide association study in GeneSTAR (N = 726). Platelet RNA seq data from 110 participants was used to build gene expression imputation models via PrediXcan, and a transcriptome-wide association study (TWAS) of platelet aggregation was conducted in 617 independent AA individuals. Summary statistics from the TWAS were used to build the Polygenic Transcriptome-wide Risk Score (PTRS). Four models adjusted for age and sex were evaluated: (1) genotype alone (PRS), (2) gene expression only (PTRS), (3) a linear combination of PRS and PTRS, and (4) multi-omic XGBoost models using either 163,000 LD pruned SNPs or 120 genomic principal components (PCs) and imputed transcriptomes. Performance was assessed in an independent cohort of AA clopidogrel-treated patients (N = 143) using delta R^2 for PRU compared to a baseline model (age, sex, diabetes, plus previously identified genetic predictors; R^2 = 0.096). Results: The XGBoost model incorporating imputed platelet gene expression and genomic PCs performed best, improving model fit by delta R^2 = 0.081. This outperformed PRS-based and expression-only models (delta R^2 = 0.015-0.029). In multivariate analysis, XGBoost, in addition to known clinical and genetic predictors, explained 16% of the variability in PRU. PEAR1 and GSTM1 expression were highly influential in the model. Top-weighted PCs captured signals that were enriched in the platelet-derived growth factor receptor (PDGFR) pathway and TBXA2R variants. Conclusion: Integrating multi-omic data via XGBoost substantially improves clopidogrel response prediction in AAs.",
+  "doi": "10.64898/2026.12.23.26371360",
+  "arxiv_id": null,
+  "matched_keywords": [
+   "genome-wide association",
+   "TWAS"
+  ],
+  "score": 7.8,
+  "score_reason": "Integrates GWAS summary statistics (PRS-CS), eQTL expression imputation (PrediXcan), TWAS, and PTRS into a multi-omic prediction pipeline for complex traits in diverse populations.",
+  "chinese_explanation": "该论文探索了多组学数据整合在药物基因组学表型预测中的应用，联合使用了基于GWAS汇总统计量的PRS-CS模型、基于PrediXcan的血小板eQTL表达插补模型以及全转录组关联研究（TWAS）生成的PTRS分值。研究展示了将TWAS和插补表达量与基因组主成分及XGBoost机器学习模型结合的框架，显著提高了表型变异的解释度，对GWAS与TWAS融合分析具有方法学借鉴意义。",
+  "key": "10.64898/2026.12.23.26371360",
+  "issue": "2026-12-27"
+ },
+ {
+  "title": "Distance based feature selection for microRNA-cancer classification",
+  "authors": [
+   "Aljosa Marjanovic",
+   "Annika Betken",
+   "Catharina Gerarda Maria Groothuis-Oudshoorn",
+   "Johan de Rooij",
+   "Katharina Proksch"
+  ],
+  "source": "arXiv",
+  "date": "2026-12-24",
+  "link": "https://arxiv.org/abs/2612.41404v1",
+  "abstract": "MicroRNA (miRNA) expression profiles are of interest as potential cancer biomarkers, but the large number of measured miRNAs and the need to consider combinations of features make informative panel selection challenging. We develop a geometry-driven feature selection framework that can be used to find subsets of miRNAs with significant distributional differences between groups in case/control studies. The method maximizes separation in the original feature space by comparing within-class and between-class interpoint distance distributions. We score candidate miRNA subsets using either probability-based comparisons of interpoint distances or the overlap of their distance distributions, combined with greedy bottom-up and top-down searches. We benchmark the approach on 11 independent tissue-derived GEO tumor-control studies spanning multiple tissues and tumor types. Across datasets, the stabilized bottom-up procedure typically returns small panels (often 4-20 miRNAs) while achieving mean AUC comparable to differential expression and standard selectors (ReliefF, mRMR, LASSO, ElasticNet). The comparison of search strategies showed that the top-down variant tends to retain larger panels, while the stabilized bottom-up procedure more consistently preserves competitive classification performance with substantially fewer selected miRNAs. A literature-based inspection of panels from colorectal and lung cancer datasets identifies selected miRNAs previously investigated in cancer-related studies. The study demonstrates that distance-distribution objectives can yield concise, interpretable miRNA signatures with competitive predictive performance across diverse cancer/control datasets.",
+  "doi": null,
+  "arxiv_id": "2612.41404",
+  "matched_keywords": [
+   "differential expression"
+  ],
+  "score": 7.5,
+  "score_reason": "Presents a novel distance-distribution geometry feature selection framework for high-dimensional transcriptomic datasets as an alternative to standard differential expression and penalized regression models.",
+  "chinese_explanation": "论文针对高维表达谱（如miRNA和基因表达数据）的特征选择难题，提出了一种基于类内与类间点间距离分布差异的几何特征选择框架。该方法通过概率比较和距离分布重叠度指标设计贪婪搜索策略，相比传统的差异表达分析（DE）、LASSO和ElasticNet，能够在保持优异分类AUC的前提下筛选出更小且更具可解释性的表达特征面板。",
+  "key": "2612.41404",
+  "issue": "2026-12-27"
  }
 ]
