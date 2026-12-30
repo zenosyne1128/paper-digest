@@ -2944,5 +2944,139 @@
   "chinese_explanation": "论文针对高维表达谱（如miRNA和基因表达数据）的特征选择难题，提出了一种基于类内与类间点间距离分布差异的几何特征选择框架。该方法通过概率比较和距离分布重叠度指标设计贪婪搜索策略，相比传统的差异表达分析（DE）、LASSO和ElasticNet，能够在保持优异分类AUC的前提下筛选出更小且更具可解释性的表达特征面板。",
   "key": "2612.41404",
   "issue": "2026-12-27"
+ },
+ {
+  "title": "A tissue-by-regulatory-layer map of complex-trait heritability from sequence-based variant-effect predictions",
+  "authors": [
+   "Choi, B. H.",
+   "Jeong, J."
+  ],
+  "source": "medrxiv",
+  "date": "2026-12-27",
+  "link": "https://doi.org/10.64898/2026.10.16.26365786",
+  "abstract": "Whether sequence-based predictions inform complex-trait heritability through the location of active regulatory elements or the predicted allelic effects of variants within them is unresolved; earlier allelic-effect annotations of chromatin marks added little beyond reference-allele predictions. To address this, we built a map of SNP heritability across 12 tissue groups and six regulatory layers for 14 traits and a 106-GWAS panel, by stratified LD score regression with effect annotations (the 5% of 5.8 million common variants with the largest AlphaGenome-predicted allelic effects in each tissue group and layer). The map placed the 14 traits in expected tissues, and top-ranked effect annotations retained medians of 70% and 95% of their signal conditional on measured peaks and brain and monocyte eQTLs. In the panel, conditional on predicted activity, the signal of transcription-initiation (CAGE) effect annotations fell 90% on average, whereas chromatin-accessibility (DNase) effect annotations retained 94%; among variants of equal predicted accessibility, those with larger predicted effects carried more heritability. Much of the DNase signal lay in shared variants (top 5% in at least eight tissue groups), which carried heritability irrespective of tissue; few-group variants (at most three) carried more in trait-concordant tissues. A pre-specified evaluation in 16 Million Veteran Program GWAS replicated the DNase signal beyond predicted activity and the signal of shared variants; the tissue concordance of few-group variants was weak. These results suggest that, in sequence-based heritability maps, activity conditioning separates predicted allelic effects on chromatin accessibility from active-element location, and separating shared variants distinguishes tissue-independent signal from tissue enrichment.",
+  "doi": "10.64898/2026.10.16.26365786",
+  "arxiv_id": null,
+  "matched_keywords": [
+   "GWAS",
+   "eQTL"
+  ],
+  "score": 9.2,
+  "score_reason": "Methodologically advances genetic causal inference and heritability partitioning (S-LDSC) by incorporating deep learning variant-effect predictions across tissue regulatory layers and conditioning on measured eQTLs.",
+  "chinese_explanation": "该研究利用深度学习模型（AlphaGenome）预测的变异效应结合分层LD score回归（S-LDSC），构建了跨12个组织组和6个调控层面的复杂性状遗传率图谱。文章通过在已知eQTL和染色质峰值上进行条件分析，分离了预测的基因组活性位置与等位基因效应大小对遗传率的贡献。这种整合序列预测、GWAS与eQTL数据的方法为解释复杂性状的遗传架构和基因调控提供了可复用的统计遗传学框架。",
+  "key": "10.64898/2026.10.16.26365786",
+  "issue": "2026-12-30"
+ },
+ {
+  "title": "Propensity score with factor loadings: evaluating the effect of the Paris Agreement on the returns of European stocks",
+  "authors": [
+   "Angelo Forino",
+   "Andrea Mercatanti",
+   "Giacomo Morelli"
+  ],
+  "source": "Journal of the Royal Statistical Society Series A: Statistics in Society",
+  "date": "2026-12-29",
+  "link": "https://doi.org/10.1093/jrsssa/qnag138",
+  "abstract": "<jats:title>Abstract</jats:title>\n                  Factor models for longitudinal data, where policy adoption is unconfounded with respect to a low-dimensional set of latent factor loadings, have become increasingly popular for causal inference. Most existing approaches, however, rely on a causal finite-sample approach or computationally intensive methods, limiting their applicability and external validity. We propose a novel method for panel causal inference within a super-population framework, based on inverse propensity score weighting, where the propensity score is a function of latent factor loadings. The approach relaxes the traditional restrictive assumptions of causal panel methods, while offering advantages in terms of causal interpretability, policy relevance, and computational efficiency. Under standard assumptions, we develop a 3-step estimation procedure for the average treatment effect on the treated and derive its large-sample properties using M-estimation theory. Simulation results show that the proposed estimator remains reliable across designs, including settings with misspecified factor structure and weakly dependent errors. We apply the method to assess the causal effect of the Paris Agreement—a policy aimed at fostering the transition to a low-carbon economy—on European stock returns. Our empirical results suggest a statistically significant negative short-run effect on the stock returns of firms that demonstrate a strong commitment to sustainability.",
+  "doi": "10.1093/jrsssa/qnag138",
+  "arxiv_id": null,
+  "matched_keywords": [
+   "causal inference"
+  ],
+  "score": 8.2,
+  "score_reason": "Proposes a novel methodology for panel data causal inference using inverse propensity score weighting with latent factor loadings and M-estimation theoretical guarantees.",
+  "chinese_explanation": "该论文针对面板数据中的因果推断问题，提出了一种基于潜在因子载荷（latent factor loadings）的逆倾向得分加权新方法。研究在超总体框架下设计了三步估计程序，并利用M-估计理论推导了估计量的大样本性质，能够在存在未观测混杂及因子结构错配时保持稳健。这种将潜在因子模型与倾向得分结合的思想对处理复杂观测数据的因果推断具有重要的统计学借鉴意义。",
+  "key": "10.1093/jrsssa/qnag138",
+  "issue": "2026-12-30"
+ },
+ {
+  "title": "KLF4 redirects late retinal progenitor fate by coordinating transcriptional and chromatin accessibility changes",
+  "authors": [
+   "Oliveira-Valenca, V. M.",
+   "Roberts, J. M.",
+   "Chang, F.",
+   "Bosco, A.",
+   "Vetter, M. L.",
+   "Silveira, M. S."
+  ],
+  "source": "biorxiv",
+  "date": "2026-12-27",
+  "link": "https://doi.org/10.64898/2026.06.28.734840",
+  "abstract": "Developmental changes in retinal progenitor cell (RPC) competence progressively limit the capacity to generate early-born neurons, including retinal ganglion cells (RGCs). Understanding how to overcome these restrictions could inform strategies to replace neurons lost to injury or disease. Previously, we showed that overexpression of Klf4 in late RPCs, which are normally restricted from producing RGCs, induces cells that display a subset of properties characteristic of RGCs. However, the extent to which KLF4-induced cells acquire RGC identity, and the transcriptional and epigenetic changes accompanying this fate redirection remained unclear. Here, we integrated single-cell transcriptomics, developmental atlas comparisons, and chromatin accessibility profiling to define the extent of KLF4-induced reprogramming in late RPCs. scRNA-seq analysis revealed altered transcriptional states and shifts in retinal cell fate following Klf4 overexpression, and comparison with a mouse developmental atlas supported the acquisition of an RGC-like transcriptional identity in a subset of induced cells. In parallel, ATAC-seq revealed widespread changes in chromatin accessibility, including increased accessibility at genomic regions proximal to upregulated genes involved in RGC identity. These findings support the induction of an RGC-like gene expression program with changes in the chromatin landscape, and support partial reprogramming of late RPCs beyond their normal developmental competence. By characterizing both the resulting cell identities and the accompanying regulatory changes, this study provides a foundation for understanding how KLF4 overcomes restrictions on retinal neuron production.",
+  "doi": "10.64898/2026.06.28.734840",
+  "arxiv_id": null,
+  "matched_keywords": [
+   "single-cell"
+  ],
+  "score": 7.8,
+  "score_reason": "Integrates single-cell RNA-seq with ATAC-seq chromatin accessibility profiling to dissect transcription factor-driven cell fate reprogramming and gene regulatory networks.",
+  "chinese_explanation": "该研究结合单细胞转录组测序（scRNA-seq）、发育图谱对比以及ATAC-seq染色质可及性分析，系统解析了KLF4转录因子对晚期视网膜祖细胞重编程的调控机制。研究展示了KLF4如何通过重构目标基因启动子区域的染色质可及性来定向改变细胞命运。这种整合单细胞多组学（表达量与染色质可及性）以推断转录调控与细胞状态转换的方法学设计具有很强的实用价值。",
+  "key": "10.64898/2026.06.28.734840",
+  "issue": "2026-12-30"
+ },
+ {
+  "title": "Transcriptomic features of limbic/striatal circuits associate with learning in hyperactive Myt1l haploinsufficient mice",
+  "authors": [
+   "Jones, E. F.",
+   "Murrell, C. L.",
+   "McCullough, K. B.",
+   "Nasiru, M.",
+   "Nwacha, A.",
+   "McFarland White, K.",
+   "Nemera, M.",
+   "Feng, A.",
+   "Boua, K.",
+   "D'Souza, R.",
+   "Ji, J.",
+   "Law, T.",
+   "Mellor, R.",
+   "Ji, W.",
+   "Chaturvedi, S. M.",
+   "Fronick, C.",
+   "Ponce, J.",
+   "Chase, R.",
+   "Oviedo, H. V.",
+   "Fulton, R.",
+   "Gaidica, M.",
+   "Mitra, R. D.",
+   "Gabel, H. W.",
+   "Maloney, S. E.",
+   "Kravitz, A. V.",
+   "Dougherty, J. D."
+  ],
+  "source": "biorxiv",
+  "date": "2026-12-27",
+  "link": "https://doi.org/10.64898/2026.12.22.776228",
+  "abstract": "MYT1L haploinsufficiency causes MYT1L Syndrome, characterized by broad neurodevelopmental delays and significant challenges for patients/families due to emotional dysregulation, inattention, hyperactivity, and impulsivity. Here, using a comprehensive activity and learning pipeline on MYT1L Syndrome model mice and littermate controls, we demonstrate that individual mice exhibit stable, trait-like behavioral patterns across multiple tasks, revealing an interconnected axis of activity, learning, and behavioral regulation. Further, Myt1l haploinsufficiency profoundly impacts this trait, driving substantial home-cage hyperactivity and deficits in accuracy on learning tasks - tasks thought to be associated with limbic function. To understand the links between behavior and brain development, we collected >2 million single-cell and spatial transcriptomic profiles across >30 mice comparing limbic and non-limbic regions, and related molecular features to individualistic behavior in a substantial subset of these mice. We found that the hippocampus, not cortex, carries the largest transcriptional burden in this model. Further, integrated analysis of transcriptomics and behavioral outcomes revealed strong disruptions of gene expression across specific limbic and striatal cells in both wild-type and Myt1l haploinsufficient mice, and enabled association of specific genes and cell types with learning and feeding behaviors across typical and atypical development of the brain.",
+  "doi": "10.64898/2026.12.22.776228",
+  "arxiv_id": null,
+  "matched_keywords": [
+   "single-cell"
+  ],
+  "score": 7.5,
+  "score_reason": "Demonstrates a multi-individual single-cell and spatial transcriptomic study design (>30 mice, >2M cells) linking cell-type-specific transcriptional features to quantitative behavioral phenotypes.",
+  "chinese_explanation": "该论文通过对30多只小鼠采集超过200万个细胞的单细胞与空间转录组数据，构建了将细胞类型特异性表达与个体定量行为表型直接关联的分析框架。研究发现在Myt1l单倍剂量不足模型中海马体承担了最大的转录负担，并定位了与学习和进食行为相关的特定细胞亚群和关键基因。这种跨多个体、连接单细胞异质性与宏观表型变异的研究设计为单细胞表型关联分析提供了范例。",
+  "key": "10.64898/2026.12.22.776228",
+  "issue": "2026-12-30"
+ },
+ {
+  "title": "The Relationship Between Health Education and Health: Evidence from China’s Migrant Population",
+  "authors": [
+   "Min ji Kim"
+  ],
+  "source": "Korean Association of Health and Medical Sociology",
+  "date": "2026-12-30",
+  "link": "https://doi.org/10.37243/kahms.2026.73.33",
+  "abstract": "Health education is a core public health intervention that raises preventive awareness among individuals and populations and helps reduce health risks. Although a substantial body of research has examined the relationship between health education and health, further investigation is needed into how the intensity, content, and media of health education are associated with health.Moreover, previous studies on the health of China’s migrant population have primarily focused on institutional constraints. Moving beyond this institutional perspective, this study examines the relationship between health education and health among China’s migrant population, a population for whom improving health awareness is particularly important. Using cross-sectional data from the 2017 and 2018 China Migrants Dynamic Survey (CMDS), this study conducts logistic regression, instrumental variable analysis, robustness checks, and subgroup analyses. The results show that greater intensity of health education is associated with a higher likelihood of reporting good health. Education on the prevention of both communicable and non-communicable diseases is also positively associated with good health. In addition, health education delivered through both traditional and new media is positively associated with good health among the migrant population. These associations are relatively stronger among women and older adults. The findings suggest expanding health education for populations with low health awareness, strengthening education on non-communicable disease prevention alongside communicable disease prevention. They also highlight the value of expanding health education through new media alongside traditional media and providing tailored health education for women and older adults.",
+  "doi": "10.37243/kahms.2026.73.33",
+  "arxiv_id": null,
+  "matched_keywords": [
+   "instrumental variable"
+  ],
+  "score": 7.0,
+  "score_reason": "Applies instrumental variable (IV) estimation methods to observational survey data to address endogeneity and evaluate health intervention causal effects.",
+  "chinese_explanation": "该研究利用中国流动人口动态监测调查（CMDS）微观数据，运用工具变量法（IV）评估了健康教育强度及传播渠道对人群健康状况的因果影响。论文重点展示了如何使用工具变量克服观察性研究中的自选择和未观测混杂偏误，并配合异质性分析与稳健性检验。该文为应用工具变量评估公共卫生和流行病学干预效果提供了实际案例。",
+  "key": "10.37243/kahms.2026.73.33",
+  "issue": "2026-12-30"
  }
 ]
