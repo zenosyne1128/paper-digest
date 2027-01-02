@@ -3078,5 +3078,134 @@
   "chinese_explanation": "该研究利用中国流动人口动态监测调查（CMDS）微观数据，运用工具变量法（IV）评估了健康教育强度及传播渠道对人群健康状况的因果影响。论文重点展示了如何使用工具变量克服观察性研究中的自选择和未观测混杂偏误，并配合异质性分析与稳健性检验。该文为应用工具变量评估公共卫生和流行病学干预效果提供了实际案例。",
   "key": "10.37243/kahms.2026.73.33",
   "issue": "2026-12-30"
+ },
+ {
+  "title": "Zero-shot perturbation forecasting with a biophysical virtual regulatory network",
+  "authors": [
+   "Yang, Z.",
+   "Huang, S.",
+   "Bai, G.",
+   "Guo, Y.",
+   "Quan, C.",
+   "Wang, J.",
+   "Dong, J.",
+   "Li, S. Z."
+  ],
+  "source": "biorxiv",
+  "date": "2026-12-30",
+  "link": "https://doi.org/10.64898/2026.06.05.729520",
+  "abstract": "Forecasting transcriptional responses to untested genetic perturbations is central to virtual cells. Yet data-inferred gene regulatory networks (GRNs) depend on co-expression or matched multi-omics, whereas GRN-free deep models compress intracellular cascades into opaque black-box endpoints that extrapolate poorly. Here we introduce PerturboCast, embedding an interpretable virtual GRN directly into three-dimensional protein-fold perturbation forecasting without paired epigenomics. Assembled from reference DNA via ontology-conditioned mutagenesis, chromatin gating and protein-interaction routing, it scales white-box regulation beyond motif-bearing transcription factors to thousands of indirect regulators. Expression-inferred GRNs and single-cell foundation models score near chance on physical binding, whereas PerturboCast ranks first, reflects pan-cancer codependencies and lifts unseen-regulator response correlation by 42%. Without retraining, it resolves divergent stress pathways, generalizes across genome-wide non-essential regulators and diverse human lineages, and powers PerturboCast-Agent for model-agnostic prioritization, calibration and cross-readout verification. Overall, PerturboCast establishes interpretable, scalable white-box scaffolds for virtual-cell discovery.",
+  "doi": "10.64898/2026.06.05.729520",
+  "arxiv_id": null,
+  "matched_keywords": [
+   "single-cell"
+  ],
+  "score": 8.8,
+  "score_reason": "Introduces PerturboCast for zero-shot perturbation forecasting of transcriptional responses to genetic perturbations (Perturb-seq context), embedding an interpretable virtual GRN without requiring paired epigenomics.",
+  "chinese_explanation": "该研究针对单细胞基因扰动实验（Perturb-seq相关场景），提出了名为 PerturboCast 的白盒虚拟基因调控网络（GRN）模型。该方法无需配对的表观基因组数据，即可预测未测试基因扰动引起的转录组响应，在跨基因组非必需调节因子及物理结合预测中表现出优异的泛化能力，对单细胞因果调控推断与扰动预测具有重要借鉴价值。",
+  "key": "10.64898/2026.06.05.729520",
+  "issue": "2027-01-02"
+ },
+ {
+  "title": "Genetic architecture and shared mechanisms of common, understudied diseases",
+  "authors": [
+   "Maik Pietzner",
+   "Spiros Denaxas",
+   "Summaira Yasmeen",
+   "Maria A. Ulmar",
+   "Hannah E. Schmidt",
+   "Burulça Uluvar",
+   "Aakash Nepal",
+   "Mine Koprulu",
+   "Julia Carrasco-Zanini",
+   "Matthias Arnold",
+   "Annika Vogt",
+   "Gabi Kastenmüller",
+   "Harry Hemingway",
+   "Claudia Langenberg"
+  ],
+  "source": "Nature Genetics",
+  "date": "2026-12-30",
+  "link": "https://www.nature.com/articles/s41588-024-01746-2",
+  "abstract": "<p>Nature Genetics, Published online: 30 December 2026; <a href=\"https://www.nature.com/articles/s41588-024-01746-2\">doi:10.1038/s41588-024-01746-2</a></p>This large-scale analysis of UK Biobank integrates genetic results for many common diseases that are mostly treated in primary care, identifying substantial pleiotropy as well as potential drug repurposing candidates.",
+  "doi": "10.1038/s41588-024-01746-2",
+  "arxiv_id": null,
+  "matched_keywords": [
+   "pleiotropy"
+  ],
+  "score": 8.6,
+  "score_reason": "Integrates genetic association results for multiple common diseases in UK Biobank, systematically identifying cross-disease genetic architecture and substantial horizontal/vertical pleiotropy.",
+  "chinese_explanation": "本文发表于《Nature Genetics》，基于英国生物样本库（UK Biobank）的大规模数据，系统分析了多种常见疾病的遗传架构。研究重点揭示了广泛存在的多效性（pleiotropy）和共享遗传机制，并探索了潜在的药物重定向候选靶点，非常契合多效应/多响应基因组学与因果推断的研究方向。",
+  "key": "10.1038/s41588-024-01746-2",
+  "issue": "2027-01-02"
+ },
+ {
+  "title": "Robust inference for dynamic causal analysis: A Bayesian approach to weak instruments in macroeconomics",
+  "authors": [
+   "Domenico Giannone",
+   "Michele Lenza",
+   "Giorgio E. Primiceri"
+  ],
+  "source": "arXiv",
+  "date": "2026-12-31",
+  "link": "https://arxiv.org/abs/2612.50964v1",
+  "abstract": "We develop Bayesian methods for inference on the dynamic effects of structural shocks identified with external instruments. Our approach relies on a prior that is agnostic about instrument strength, so that posterior uncertainty appropriately reflects weak identification, a common problem in macroeconomics. We show how to implement this approach in local projections and structural vector autoregressions.",
+  "doi": null,
+  "arxiv_id": "2612.50964",
+  "matched_keywords": [
+   "robust inference"
+  ],
+  "score": 7.8,
+  "score_reason": "Develops a Bayesian robust inference methodology for weak instrumental variables using an agnostic prior on instrument strength, offering reusable statistical ideas for weak-instrument IV analysis.",
+  "chinese_explanation": "该论文针对工具变量（IV）方法中常见的“弱工具变量”推断难题，提出了一种对工具变量强度保持中立（agnostic prior）的贝叶斯推断框架。虽然摘要展示的应用场景为宏观经济动态效应，但其处理弱工具变量与后验不确定性的统计推断思路对孟德尔随机化（MR）中的稳健因果推断具有很强的统计学借鉴意义。",
+  "key": "2612.50964",
+  "issue": "2027-01-02"
+ },
+ {
+  "title": "Boundary Strength and Domain Scale Shape Enhancer-Promoter Communication in Three-Dimensional Genome",
+  "authors": [
+   "Senapati, S.",
+   "Prasad, V.",
+   "Sahoo, R.",
+   "Abbey, D.",
+   "Kumar, H."
+  ],
+  "source": "biorxiv",
+  "date": "2026-12-30",
+  "link": "https://doi.org/10.64898/2026.12.24.776643",
+  "abstract": "The functional relationship between three-dimensional chromatin architecture and transcriptional regulation remains poorly understood, as structural disruptions of topologically associating domains (TADs) often result in divergent regulatory outcomes. Here, we propose a biophysical framework to explain this variability by defining the chromatin search space through the coupling of boundary insulation (TAD shift) and TAD size (confinement volume). By integrating HiC and single-cell RNA-seq analysis from human lymphoblastoid cell line with polymer modeling, we show that TAD boundaries and size influence mean and variability of gene expression level. By using polymer modeling, we showed that TAD boundary strength and TAD size act as complementary physical parameters that regulate gene expression by modulating the probability and stability of regulatory encounters. In this framework, TADs do not function as deterministic regulatory units, but instead define constrained spatial search spaces that bias Enhancer-Promoter distances and interaction dwell times. Boundary strength primarily governs inter-TAD communication by controlling domain permeability, whereas TAD size determines intra-TAD communication by setting the effective confinement volume explored by promoters. Together, these results provide a structural and physical basis for understanding how genome organization biases transcriptional outcomes and their variation.",
+  "doi": "10.64898/2026.12.24.776643",
+  "arxiv_id": null,
+  "matched_keywords": [
+   "single-cell RNA-seq",
+   "single-cell"
+  ],
+  "score": 7.5,
+  "score_reason": "Combines single-cell RNA-seq, Hi-C, and biophysical polymer modeling to quantify how 3D genome boundary strength and TAD scale govern gene expression levels and cell-to-cell transcriptional variability.",
+  "chinese_explanation": "该文章结合单细胞RNA-seq（scRNA-seq）、Hi-C数据与高分子聚合物建模，研究了三维染色质结构（TAD边界绝缘强度与结构域尺寸）如何调控增强子-启动子相互作用以及基因表达的均值与变异度。研究从物理机制与单细胞转录组角度揭示了调控架构，为单细胞基因表达变异分析提供了新视角。",
+  "key": "10.64898/2026.12.24.776643",
+  "issue": "2027-01-02"
+ },
+ {
+  "title": "Inferring multi-target neuronal projection patterns from spatial transcriptomics with CoProjNet",
+  "authors": [
+   "Chen, S.",
+   "He, Y.",
+   "Wang, J."
+  ],
+  "source": "biorxiv",
+  "date": "2026-12-30",
+  "link": "https://doi.org/10.64898/2026.12.20.775671",
+  "abstract": "Individual neurons often innervate multiple distant brain regions, yet their joint projection patterns remain difficult to resolve from spatial molecular profiles. Existing prediction approaches primarily focus on individual targets without explicitly exploiting shared relationships among them. Here, we introduce CoProjNet, which integrates population-level co-projection relationships with the molecular and anatomical identity of individual neurons. Across 124,829 cells from 36 prefrontal cortex sections of one mouse, CoProjNet improved prediction for all 15 targets and 103 of 105 target pairs over a matched SPIDER-Seq baseline, with greater gains for complex projection patterns. CoProjNet distinguished neurons with shared projection targets but distinct additional connections within the same anatomical subregions. Integrating complementary single-cell and spatial projection measurements further prioritized infralimbic neurons for unmeasured lateral entorhinal projections, a regional connection supported by independent anatomical evidence. CoProjNet extends spatially resolved neuronal connectivity inference beyond directly measured cells and projection targets.\n\nTeaserCoProjNet infers multi-target neuronal projection patterns beyond the coverage of spatial tracing.",
+  "doi": "10.64898/2026.12.20.775671",
+  "arxiv_id": null,
+  "matched_keywords": [
+   "single-cell"
+  ],
+  "score": 7.2,
+  "score_reason": "Develops CoProjNet to perform multi-target spatial transcriptomics inference by explicitly modeling joint co-projection relationships across multiple target outputs.",
+  "chinese_explanation": "论文提出了 CoProjNet 框架，利用空间转录组学数据推断单细胞级别的多目标神经投射模式。该方法通过显式建模多个目标之间的协同投射关系（multi-target co-projection），显著提升了多响应（multi-response）维度的预测精度，展示了多目标建模在单细胞转录组数据处理中的具体应用。",
+  "key": "10.64898/2026.12.20.775671",
+  "issue": "2027-01-02"
  }
 ]
